@@ -123,9 +123,14 @@ class MainActivity : ComponentActivity() {
     private fun monitorLoop() {
         val url = currentStreamUrl ?: return
         while (shouldMonitor) {
-            if (!isConnecting && player?.isPlaying != true && isStreamAvailable(url)) {
-                Log.i(TAG, "Stream is available; connecting")
-                runOnUiThread { connectToStream(url) }
+            if (!isConnecting && isStreamAvailable(url)) {
+                runOnUiThread {
+                    // ExoPlayer must only be accessed from the application (main) thread.
+                    if (!isConnecting && player?.isPlaying != true) {
+                        Log.i(TAG, "Stream is available; connecting")
+                        connectToStream(url)
+                    }
+                }
             }
             try {
                 Thread.sleep(MONITOR_INTERVAL_MS)
