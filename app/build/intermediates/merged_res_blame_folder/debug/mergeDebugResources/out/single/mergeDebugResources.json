@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.jinnvall.andrtsp.app-debug-62:/drawable_state_idle_background.xml.flat",
+        "source": "com.jinnvall.andrtsp.app-main-64:/drawable/state_idle_background.xml"
+    },
+    {
+        "merged": "com.jinnvall.andrtsp.app-debug-62:/drawable_state_buffering_background.xml.flat",
+        "source": "com.jinnvall.andrtsp.app-main-64:/drawable/state_buffering_background.xml"
+    },
+    {
+        "merged": "com.jinnvall.andrtsp.app-debug-62:/layout_activity_main.xml.flat",
+        "source": "com.jinnvall.andrtsp.app-main-64:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.jinnvall.andrtsp.app-debug-62:/drawable_state_error_background.xml.flat",
+        "source": "com.jinnvall.andrtsp.app-main-64:/drawable/state_error_background.xml"
+    },
+    {
+        "merged": "com.jinnvall.andrtsp.app-debug-62:/drawable_state_connecting_background.xml.flat",
+        "source": "com.jinnvall.andrtsp.app-main-64:/drawable/state_connecting_background.xml"
+    }
+]

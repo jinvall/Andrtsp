@@ -1,0 +1,1504 @@
+
+22:34:09.616 -> [0;33mW (124884) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+22:34:12.637 -> I (127894) wifi:<ba-add>idx:3 (ifx:1, a6:4d:d1:fe:05:5b), tid:3, ssn:16, winSize:64
+22:34:18.309 -> W (133584) wifi:[ADDBA]rx delba, code:1, delete tid:0
+22:35:01.878 -> [0;32mI (177124) BTDM_INIT: BT controller compile version [ec4ac65][0m
+22:35:01.878 -> [0;32mI (177124) BTDM_INIT: Bluetooth MAC: 08:b6:1f:c2:16:76[0m
+22:35:01.878 -> [0;31mE (177124) BLE_INIT: controller enable failed
+22:35:01.878 -> [0m
+22:35:01.878 -> [0;31mE (177134) ble_tracker: nimble_port_init failed: 258[0m
+22:35:01.948 -> 
+22:35:01.948 -> ***ERROR*** A stack overflow in task httpd has been detected.
+22:35:01.948 -> 
+22:35:01.948 -> 
+22:35:01.948 -> Backtrace: 0x40081bc2:0x3ffdc420 0x40092af1:0x3ffdc440 0x4009587e:0x3ffdc460 0x400941f3:0x3ffdc4e0 0x400959cc:0x3ffdc500 0x4009597e:0x7a650546 |<-CORRUPTED
+22:35:01.948 -> 
+22:35:01.948 -> 
+22:35:01.948 -> 
+22:35:01.948 -> 
+22:35:01.948 -> ELF file SHA256: 60542ce709c89f1a
+22:35:01.948 -> 
+22:35:01.948 -> Rebooting...
+22:35:01.948 -> ets Jul 29 2019 12:21:46
+22:35:01.948 -> 
+22:35:01.948 -> rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+22:35:01.948 -> configsip: 0, SPIWP:0xee
+22:35:01.948 -> clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+22:35:01.948 -> mode:DIO, clock div:2
+22:35:01.948 -> load:0x3fff0030,len:7080
+22:35:01.948 -> load:0x40078000,len:15584
+22:35:01.948 -> load:0x40080400,len:4
+22:35:01.948 -> ho 8 tail 4 room 4
+22:35:01.948 -> load:0x40080404,len:3876
+22:35:01.948 -> entry 0x4008064c
+22:35:02.109 -> [0;32mI (31) boot: ESP-IDF v5.1.2 2nd stage bootloader[0m
+22:35:02.109 -> [0;32mI (31) boot: compile time Oct 15 2026 08:33:37[0m
+22:35:02.109 -> [0;32mI (31) boot: Multicore bootloader[0m
+22:35:02.109 -> [0;32mI (35) boot: chip revision: v3.0[0m
+22:35:02.109 -> [0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+22:35:02.109 -> [0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+22:35:02.109 -> [0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+22:35:02.109 -> [0;32mI (53) boot: Enabling RNG early entropy source...[0m
+22:35:02.109 -> [0;32mI (58) boot: Partition Table:[0m
+22:35:02.109 -> [0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+22:35:02.109 -> [0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+22:35:02.109 -> [0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+22:35:02.109 -> [0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00180000[0m
+22:35:02.109 -> [0;32mI (91) boot:  3 storage          Unknown data     01 82 00190000 00070000[0m
+22:35:02.109 -> [0;32mI (99) boot: End of partition table[0m
+22:35:02.109 -> [0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2c9f4h (182772) map[0m
+22:35:02.109 -> [0;32mI (178) esp_image: segment 1: paddr=0003ca1c vaddr=3ffbdb60 size=035fch ( 13820) load[0m
+22:35:02.109 -> [0;32mI (183) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=cc9dch (838108) map[0m
+22:35:02.419 -> [0;32mI (486) esp_image: segment 3: paddr=0010ca04 vaddr=3ffc115c size=025e4h (  9700) load[0m
+22:35:02.419 -> [0;32mI (490) esp_image: segment 4: paddr=0010eff0 vaddr=40080000 size=1fd94h (130452) load[0m
+22:35:02.526 -> [0;32mI (562) boot: Loaded app from partition at offset 0x10000[0m
+22:35:02.526 -> [0;32mI (562) boot: Disabling RNG early entropy source...[0m
+22:35:02.526 -> [0;32mI (574) cpu_start: Multicore app[0m
+22:35:02.526 -> [0;32mI (574) cpu_start: Pro cpu up.[0m
+22:35:02.526 -> [0;32mI (574) cpu_start: Starting app cpu, entry point is 0x40081518[0m
+22:35:02.526 -> [0;32mI (564) cpu_start: App cpu up.[0m
+22:35:02.526 -> [0;32mI (594) cpu_start: Pro cpu start user code[0m
+22:35:02.526 -> [0;32mI (595) cpu_start: cpu freq: 160000000 Hz[0m
+22:35:02.526 -> [0;32mI (595) cpu_start: Application information:[0m
+22:35:02.656 -> [0;32mI (599) cpu_start: Project name:     projecthydra-32[0m
+22:35:02.656 -> [0;32mI (605) cpu_start: App version:      31874bf-dirty[0m
+22:35:02.656 -> [0;32mI (610) cpu_start: Compile time:     Oct 15 2026 11:00:21[0m
+22:35:02.656 -> [0;32mI (616) cpu_start: ELF file SHA256:  60542ce709c89f1a...[0m
+22:35:02.656 -> [0;32mI (622) cpu_start: ESP-IDF:          v5.1.2[0m
+22:35:02.656 -> [0;32mI (627) cpu_start: Min chip rev:     v0.0[0m
+22:35:02.656 -> [0;32mI (632) cpu_start: Max chip rev:     v3.99 [0m
+22:35:02.656 -> [0;32mI (637) cpu_start: Chip rev:         v3.0[0m
+22:35:02.656 -> [0;32mI (642) heap_init: Initializing. RAM available for dynamic allocation:[0m
+22:35:02.656 -> [0;32mI (649) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+22:35:02.656 -> [0;32mI (655) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+22:35:02.656 -> [0;32mI (661) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+22:35:02.656 -> [0;32mI (667) heap_init: At 3FFCFC60 len 000103A0 (64 KiB): DRAM[0m
+22:35:02.656 -> [0;32mI (673) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+22:35:02.656 -> [0;32mI (680) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+22:35:02.656 -> [0;32mI (686) heap_init: At 4009FD94 len 0000026C (0 KiB): IRAM[0m
+22:35:02.656 -> [0;32mI (694) spi_flash: detected chip: winbond[0m
+22:35:02.656 -> [0;32mI (697) spi_flash: flash io: dio[0m
+22:35:02.656 -> [0;33mW (701) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+22:35:02.656 -> [0;32mI (715) coexist: coex firmware version: b6d5e8c[0m
+22:35:02.656 -> [0;32mI (720) app_start: Starting scheduler on CPU0[0m
+22:35:02.656 -> [0;32m[0;32mI (724) app_start: Starting scheduler on CPU1[0m
+22:35:02.796 -> I (724) main_task: Started on CPU0[0m
+22:35:02.796 -> [0;32mI (734) main_task: Calling app_main()[0m
+22:35:02.796 -> I (764) wifi:wifi driver task: 3ffd3d3c, prio:23, stack:6656, core=0
+22:35:02.796 -> I (764) wifi:wifi firmware version: 91b9630
+22:35:02.796 -> I (764) wifi:wifi certification version: v7.0
+22:35:02.796 -> I (764) wifi:config NVS flash: disabled
+22:35:02.796 -> I (764) wifi:config nano formating: disabled
+22:35:02.796 -> I (774) wifi:Init data frame dynamic rx buffer num: 32
+22:35:02.796 -> I (774) wifi:Init static rx mgmt buffer num: 5
+22:35:02.796 -> I (784) wifi:Init management short buffer num: 32
+22:35:02.796 -> I (784) wifi:Init dynamic tx buffer num: 32
+22:35:02.796 -> I (784) wifi:Init static rx buffer size: 1600
+22:35:02.796 -> I (794) wifi:Init static rx buffer num: 10
+22:35:02.870 -> I (794) wifi:Init dynamic rx buffer num: 32
+22:35:02.870 -> [0;32mI (804) wifi_init: rx ba win: 6[0m
+22:35:02.870 -> [0;32mI (804) wifi_init: tcpip mbox: 32[0m
+22:35:02.870 -> [0;32mI (804) wifi_init: udp mbox: 6[0m
+22:35:02.870 -> [0;32mI (814) wifi_init: tcp mbox: 6[0m
+22:35:02.870 -> [0;32mI (814) wifi_init: tcp tx win: 5744[0m
+22:35:02.870 -> [0;32mI (814) wifi_init: tcp rx win: 5744[0m
+22:35:02.870 -> [0;32mI (824) wifi_init: tcp mss: 1440[0m
+22:35:02.870 -> [0;32mI (824) wifi_init: WiFi IRAM OP enabled[0m
+22:35:02.870 -> [0;32mI (834) wifi_init: WiFi RX IRAM OP enabled[0m
+22:35:02.870 -> [0;32mI (834) phy_init: phy_version 4780,16b31a7,Sep 22 2023,20:42:16[0m
+22:35:02.981 -> I (944) wifi:mode : sta (08:b6:1f:c2:16:74) + softAP (08:b6:1f:c2:16:75)
+22:35:02.981 -> I (944) wifi:enable tsf
+22:35:02.981 -> I (944) wifi:Total power save buffer number: 16
+22:35:02.981 -> I (944) wifi:Init max length of beacon: 752/752
+22:35:02.981 -> I (954) wifi:Init max length of beacon: 752/752
+22:35:03.145 -> I (1204) wifi:Total power save buffer number: 16
+22:35:03.145 -> [0;32mI (1204) wifi_controller: AP started with SSID=ManagementAP[0m
+22:35:03.145 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:35:03.145 -> [0;32mI (1214) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:35:03.245 -> [0;32mI (1274) webserver: SPIFFS: 338599/414401 bytes used[0m
+22:35:03.245 -> [0;32mI (1284) webserver: Webserver started — 28 handlers registered.[0m
+22:35:03.245 -> [0;32mI (1284) main_task: Returned from app_main()[0m
+22:35:07.858 -> I (5924) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:35:07.858 -> I (5924) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:35:08.025 -> [0;32mI (6074) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:35:08.290 -> I (6364) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:35:09.917 -> 
+22:35:09.917 -> ***ERROR*** A stack overflow in task httpd has been detected.
+22:35:09.917 -> 
+22:35:09.917 -> 
+22:35:09.917 -> Backtrace: 0x40081bc2:0x3ffdc420 0x40092af1:0x3ffdc440 0x4009587e:0x3ffdc460 0x400941f3:0x3ffdc4e0 0x400959cc:0x3ffdc500 0x4009597e:0xffffffff |<-CORRUPTED
+22:35:09.971 -> 
+22:35:09.971 -> 
+22:35:09.971 -> 
+22:35:09.971 -> 
+22:35:09.971 -> ELF file SHA256: 60542ce709c89f1a
+22:35:09.971 -> 
+22:35:09.971 -> Rebooting...
+22:35:09.971 -> ets Jul 29 2019 12:21:46
+22:35:09.971 -> 
+22:35:09.971 -> rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+22:35:09.971 -> configsip: 0, SPIWP:0xee
+22:35:09.971 -> clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+22:35:09.971 -> mode:DIO, clock div:2
+22:35:09.971 -> load:0x3fff0030,len:7080
+22:35:09.971 -> load:0x40078000,len:15584
+22:35:09.971 -> load:0x40080400,len:4
+22:35:09.971 -> ho 8 tail 4 room 4
+22:35:09.971 -> load:0x40080404,len:3876
+22:35:09.971 -> entry 0x4008064c
+22:35:10.074 -> [0;32mI (31) boot: ESP-IDF v5.1.2 2nd stage bootloader[0m
+22:35:10.074 -> [0;32mI (31) boot: compile time Oct 15 2026 08:33:37[0m
+22:35:10.074 -> [0;32mI (31) boot: Multicore bootloader[0m
+22:35:10.074 -> [0;32mI (35) boot: chip revision: v3.0[0m
+22:35:10.074 -> [0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+22:35:10.074 -> [0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+22:35:10.074 -> [0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+22:35:10.074 -> [0;32mI (53) boot: Enabling RNG early entropy source...[0m
+22:35:10.074 -> [0;32mI (58) boot: Partition Table:[0m
+22:35:10.074 -> [0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+22:35:10.074 -> [0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+22:35:10.110 -> [0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+22:35:10.110 -> [0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00180000[0m
+22:35:10.110 -> [0;32mI (91) boot:  3 storage          Unknown data     01 82 00190000 00070000[0m
+22:35:10.110 -> [0;32mI (99) boot: End of partition table[0m
+22:35:10.110 -> [0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2c9f4h (182772) map[0m
+22:35:10.180 -> [0;32mI (178) esp_image: segment 1: paddr=0003ca1c vaddr=3ffbdb60 size=035fch ( 13820) load[0m
+22:35:10.180 -> [0;32mI (183) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=cc9dch (838108) map[0m
+22:35:10.452 -> [0;32mI (486) esp_image: segment 3: paddr=0010ca04 vaddr=3ffc115c size=025e4h (  9700) load[0m
+22:35:10.452 -> [0;32mI (490) esp_image: segment 4: paddr=0010eff0 vaddr=40080000 size=1fd94h (130452) load[0m
+22:35:10.512 -> [0;32mI (562) boot: Loaded app from partition at offset 0x10000[0m
+22:35:10.512 -> [0;32mI (562) boot: Disabling RNG early entropy source...[0m
+22:35:10.567 -> [0;32mI (574) cpu_start: Multicore app[0m
+22:35:10.567 -> [0;32mI (574) cpu_start: Pro cpu up.[0m
+22:35:10.567 -> [0;32mI (574) cpu_start: Starting app cpu, entry point is 0x40081518[0m
+22:35:10.567 -> [0;32mI (564) cpu_start: App cpu up.[0m
+22:35:10.567 -> [0;32mI (594) cpu_start: Pro cpu start user code[0m
+22:35:10.567 -> [0;32mI (595) cpu_start: cpu freq: 160000000 Hz[0m
+22:35:10.567 -> [0;32mI (595) cpu_start: Application information:[0m
+22:35:10.607 -> [0;32mI (599) cpu_start: Project name:     projecthydra-32[0m
+22:35:10.607 -> [0;32mI (605) cpu_start: App version:      31874bf-dirty[0m
+22:35:10.607 -> [0;32mI (610) cpu_start: Compile time:     Oct 15 2026 11:00:21[0m
+22:35:10.607 -> [0;32mI (616) cpu_start: ELF file SHA256:  60542ce709c89f1a...[0m
+22:35:10.607 -> [0;32mI (622) cpu_start: ESP-IDF:          v5.1.2[0m
+22:35:10.607 -> [0;32mI (627) cpu_start: Min chip rev:     v0.0[0m
+22:35:10.685 -> [0;32mI (632) cpu_start: Max chip rev:     v3.99 [0m
+22:35:10.685 -> [0;32mI (637) cpu_start: Chip rev:         v3.0[0m
+22:35:10.685 -> [0;32mI (642) heap_init: Initializing. RAM available for dynamic allocation:[0m
+22:35:10.685 -> [0;32mI (649) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+22:35:10.685 -> [0;32mI (655) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+22:35:10.685 -> [0;32mI (661) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+22:35:10.685 -> [0;32mI (667) heap_init: At 3FFCFC60 len 000103A0 (64 KiB): DRAM[0m
+22:35:10.685 -> [0;32mI (673) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+22:35:10.685 -> [0;32mI (680) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+22:35:10.685 -> [0;32mI (686) heap_init: At 4009FD94 len 0000026C (0 KiB): IRAM[0m
+22:35:10.685 -> [0;32mI (694) spi_flash: detected chip: winbond[0m
+22:35:10.750 -> [0;32mI (697) spi_flash: flash io: dio[0m
+22:35:10.750 -> [0;33mW (701) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+22:35:10.750 -> [0;32mI (715) coexist: coex firmware version: b6d5e8c[0m
+22:35:10.750 -> [0;32mI (720) app_start: Starting scheduler on CPU0[0m
+22:35:10.750 -> [0;32m[0;32mI (724) app_start: Starting scheduler on CPU1[0m
+22:35:10.750 -> I (724) main_task: Started on CPU0[0m
+22:35:10.750 -> [0;32mI (734) main_task: Calling app_main()[0m
+22:35:10.818 -> I (764) wifi:wifi driver task: 3ffd3d3c, prio:23, stack:6656, core=0
+22:35:10.818 -> I (764) wifi:wifi firmware version: 91b9630
+22:35:10.818 -> I (764) wifi:wifi certification version: v7.0
+22:35:10.818 -> I (764) wifi:config NVS flash: disabled
+22:35:10.818 -> I (764) wifi:config nano formating: disabled
+22:35:10.818 -> I (774) wifi:Init data frame dynamic rx buffer num: 32
+22:35:10.818 -> I (774) wifi:Init static rx mgmt buffer num: 5
+22:35:10.818 -> I (784) wifi:Init management short buffer num: 32
+22:35:10.818 -> I (784) wifi:Init dynamic tx buffer num: 32
+22:35:10.818 -> I (784) wifi:Init static rx buffer size: 1600
+22:35:10.818 -> I (794) wifi:Init static rx buffer num: 10
+22:35:10.818 -> I (794) wifi:Init dynamic rx buffer num: 32
+22:35:10.818 -> [0;32mI (804) wifi_init: rx ba win: 6[0m
+22:35:10.818 -> [0;32mI (804) wifi_init: tcpip mbox: 32[0m
+22:35:10.818 -> [0;32mI (804) wifi_init: udp mbox: 6[0m
+22:35:10.818 -> [0;32mI (814) wifi_init: tcp mbox: 6[0m
+22:35:10.818 -> [0;32mI (814) wifi_init: tcp tx win: 5744[0m
+22:35:10.818 -> [0;32mI (814) wifi_init: tcp rx win: 5744[0m
+22:35:10.818 -> [0;32mI (824) wifi_init: tcp mss: 1440[0m
+22:35:10.902 -> [0;32mI (824) wifi_init: WiFi IRAM OP enabled[0m
+22:35:10.902 -> [0;32mI (834) wifi_init: WiFi RX IRAM OP enabled[0m
+22:35:10.902 -> [0;32mI (834) phy_init: phy_version 4780,16b31a7,Sep 22 2023,20:42:16[0m
+22:35:10.949 -> I (934) wifi:mode : sta (08:b6:1f:c2:16:74) + softAP (08:b6:1f:c2:16:75)
+22:35:10.949 -> I (934) wifi:enable tsf
+22:35:10.949 -> I (934) wifi:Total power save buffer number: 16
+22:35:10.949 -> I (934) wifi:Init max length of beacon: 752/752
+22:35:10.949 -> I (944) wifi:Init max length of beacon: 752/752
+22:35:11.158 -> I (1194) wifi:Total power save buffer number: 16
+22:35:11.158 -> [0;32mI (1194) wifi_controller: AP started with SSID=ManagementAP[0m
+22:35:11.158 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:35:11.158 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:35:11.210 -> [0;32mI (1264) webserver: SPIFFS: 338599/414401 bytes used[0m
+22:35:11.277 -> [0;32mI (1274) webserver: Webserver started — 28 handlers registered.[0m
+22:35:11.277 -> [0;32mI (1274) main_task: Returned from app_main()[0m
+22:37:13.500 -> I (123534) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:37:13.500 -> I (123534) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:37:14.165 -> [0;32mI (124184) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:37:14.430 -> I (124484) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:37:26.602 -> [0;33mW (136624) httpd_txrx: httpd_sock_err: error in send : 104[0m
+22:37:26.602 -> [0;33mW (136624) httpd_uri: httpd_uri: uri handler execution failed[0m
+22:37:31.050 -> I (141104) wifi:<ba-add>idx:3 (ifx:1, a6:4d:d1:fe:05:5b), tid:3, ssn:16, winSize:64
+22:37:32.377 -> W (142414) wifi:[ADDBA]rx delba, code:1, delete tid:0
+22:38:48.392 -> [0;32mI (218434) wifi_controller/ap_scanner: Found 8 APs.[0m
+22:39:21.888 -> ⸮⸮
+22:39:21.888 -> ⸮⸮؎⸮B6⸮⸮⸮⸮⸮⸮>⸮⸮&⸮⸮⸮⸮⸮_⸮B)⸮N⸮⸮bb⸮⸮⸮9⸮!⸮⸮⸮熍@3y⸮A⸮⸮H⸮⸮NťH⸮)⸮@5)j⸮2hE⸮8)⸮⸮⸮DWj⸮⸮⸮*nv !F⸮irb6⸮⸮1⸮jx⸮ )⸮⸮⸮)⸮H1⸮⸮⸮
+22:39:21.888 -> ⸮H⸮⸮N⸮⸮⸮⸮kz⸮⸮
+22:39:21.888 -> NΝz⸮U.N9⸮!H)⸮!⸮⸮D⸮`Ϥ⸮⸮H⸮⸮.⸮J⸮bȡ⸮v&n⸮D,⸮⸮⸮1⸮⸮⸮⸮!⸮
+22:39:21.888 -> 
+22:39:21.888 -> ⸮y⸮g⸮⸮H⸮blX⸮1W⸮ɩ⸮G⸮⸮!⸮⸮S⸮⸮⸮N5dj⸮⸮⸮⸮D:e9⸮⸮
+22:39:21.888 -> ⸮⸮8⸮g⸮΂H|I (5864) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:39:26.284 -> I (5864) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:39:26.450 -> [0;32mI (6034) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:39:26.782 -> I (6344) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:39:43.470 -> I (23044) wifi:<ba-add>idx:3 (ifx:1, a6:4d:d1:fe:05:5b), tid:3, ssn:16, winSize:64
+22:39:46.090 -> [0;32mI (25674) wifi_controller/ap_scanner: Found 6 APs.[0m
+22:41:54.972 -> [0;32mI (154524) BTDM_INIT: BT controller compile version [ec4ac65][0m
+22:41:54.972 -> [0;32mI (154534) BTDM_INIT: Bluetooth MAC: 08:b6:1f:c2:16:76[0m
+22:41:54.972 -> [0;31mE (154534) BLE_INIT: controller enable failed
+22:41:54.972 -> [0m
+22:41:54.972 -> [0;31mE (154534) ble_tracker: nimble_port_init failed: 258[0m
+22:41:55.028 -> 
+22:41:55.028 -> ***ERROR*** A stack overflow in task httpd has been detected.
+22:41:55.028 -> 
+22:41:55.028 -> 
+22:41:55.028 -> Backtrace: 0x40081bc2:0x3ffdc420 0x40092af1:0x3ffdc440 0x4009587e:0x3ffdc460 0x400941f3:0x3ffdc4e0 0x400959cc:0x3ffdc500 0x4009597e:0xffffffff |<-CORRUPTED
+22:41:55.081 -> 
+22:41:55.081 -> 
+22:41:55.081 -> 
+22:41:55.081 -> 
+22:41:55.081 -> ELF file SHA256: 60542ce709c89f1a
+22:41:55.081 -> 
+22:41:55.081 -> Rebooting...
+22:41:55.081 -> ets Jul 29 2019 12:21:46
+22:41:55.081 -> 
+22:41:55.081 -> rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+22:41:55.081 -> configsip: 0, SPIWP:0xee
+22:41:55.081 -> clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+22:41:55.081 -> mode:DIO, clock div:2
+22:41:55.081 -> load:0x3fff0030,len:7080
+22:41:55.081 -> load:0x40078000,len:15584
+22:41:55.081 -> load:0x40080400,len:4
+22:41:55.081 -> ho 8 tail 4 room 4
+22:41:55.081 -> load:0x40080404,len:3876
+22:41:55.081 -> entry 0x4008064c
+22:41:55.081 -> [0;32mI (31) boot: ESP-IDF v5.1.2 2nd stage bootloader[0m
+22:41:55.081 -> [0;32mI (31) boot: compile time Oct 15 2026 08:33:37[0m
+22:41:55.081 -> [0;32mI (31) boot: Multicore bootloader[0m
+22:41:55.153 -> [0;32mI (35) boot: chip revision: v3.0[0m
+22:41:55.153 -> [0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+22:41:55.153 -> [0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+22:41:55.153 -> [0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+22:41:55.153 -> [0;32mI (53) boot: Enabling RNG early entropy source...[0m
+22:41:55.153 -> [0;32mI (58) boot: Partition Table:[0m
+22:41:55.153 -> [0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+22:41:55.153 -> [0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+22:41:55.153 -> [0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+22:41:55.153 -> [0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00180000[0m
+22:41:55.153 -> [0;32mI (91) boot:  3 storage          Unknown data     01 82 00190000 00070000[0m
+22:41:55.215 -> [0;32mI (99) boot: End of partition table[0m
+22:41:55.215 -> [0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2c9f4h (182772) map[0m
+22:41:55.253 -> [0;32mI (178) esp_image: segment 1: paddr=0003ca1c vaddr=3ffbdb60 size=035fch ( 13820) load[0m
+22:41:55.253 -> [0;32mI (183) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=cc9dch (838108) map[0m
+22:41:55.537 -> [0;32mI (486) esp_image: segment 3: paddr=0010ca04 vaddr=3ffc115c size=025e4h (  9700) load[0m
+22:41:55.537 -> [0;32mI (490) esp_image: segment 4: paddr=0010eff0 vaddr=40080000 size=1fd94h (130452) load[0m
+22:41:55.636 -> [0;32mI (562) boot: Loaded app from partition at offset 0x10000[0m
+22:41:55.636 -> [0;32mI (562) boot: Disabling RNG early entropy source...[0m
+22:41:55.636 -> [0;32mI (574) cpu_start: Multicore app[0m
+22:41:55.636 -> [0;32mI (574) cpu_start: Pro cpu up.[0m
+22:41:55.636 -> [0;32mI (574) cpu_start: Starting app cpu, entry point is 0x40081518[0m
+22:41:55.636 -> [0;32mI (564) cpu_start: App cpu up.[0m
+22:41:55.678 -> [0;32mI (594) cpu_start: Pro cpu start user code[0m
+22:41:55.678 -> [0;32mI (595) cpu_start: cpu freq: 160000000 Hz[0m
+22:41:55.678 -> [0;32mI (595) cpu_start: Application information:[0m
+22:41:55.678 -> [0;32mI (599) cpu_start: Project name:     projecthydra-32[0m
+22:41:55.678 -> [0;32mI (605) cpu_start: App version:      31874bf-dirty[0m
+22:41:55.678 -> [0;32mI (610) cpu_start: Compile time:     Oct 15 2026 11:00:21[0m
+22:41:55.678 -> [0;32mI (616) cpu_start: ELF file SHA256:  60542ce709c89f1a...[0m
+22:41:55.717 -> [0;32mI (622) cpu_start: ESP-IDF:          v5.1.2[0m
+22:41:55.717 -> [0;32m
+22:41:55.717 -> [0;32mI (637) cpu_start: Chip rev:         v3.0[0m
+22:41:55.717 -> [0;32mI (642) heap_init: Initializing. RAM available for dynamic allocation:[0m
+22:41:55.717 -> [0;32mI (649) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+22:41:55.717 -> [0;32mI (655) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+22:41:55.717 -> [0;32mI (661) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+22:41:55.772 -> [0;32mI (667) heap_init: At 3FFCFC60 len 000103A0 (64 KiB): DRAM[0m
+22:41:55.772 -> [0;32mI (673) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+22:41:55.772 -> [0;32mI (680) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+22:41:55.772 -> [0;32mI (686) heap_init: At 4009FD94 len 0000026C (0 KiB): IRAM[0m
+22:41:55.772 -> [0;32mI (694) spi_flash: detected chip: winbond[0m
+22:41:55.772 -> [0;32mI (697) spi_flash: flash io: dio[0m
+22:41:55.772 -> [0;33mW (701) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+22:41:55.772 -> [0;32mI (715) coexist: coex firmware version: b6d5e8c[0m
+22:41:55.812 -> [0;32mI (720) app_start: Starting scheduler on CPU0[0m
+22:41:55.812 -> [0;32m[0;32mI (724) app_start: Starting scheduler on CPU1[0m
+22:41:55.812 -> I (724) main_task: Started on CPU0[0m
+22:41:55.812 -> [0;32mI (734) main_task: Calling app_main()[0m
+22:41:55.839 -> I (764) wifi:wifi driver task: 3ffd3d3c, prio:23, stack:6656, core=0
+22:41:55.839 -> I (764) wifi:wifi firmware version: 91b9630
+22:41:55.839 -> I (764) wifi:wifi certification version: v7.0
+22:41:55.839 -> I (764) wifi:config NVS flash: disabled
+22:41:55.839 -> I (764) wifi:config nano formating: disabled
+22:41:55.839 -> I (774) wifi:Init data frame dynamic rx buffer num: 32
+22:41:55.839 -> I (774) wifi:Init static rx mgmt buffer num: 5
+22:41:55.839 -> I (784) wifi:Init management short buffer num: 32
+22:41:55.895 -> I (784) wifi:Init dynamic tx buffer num: 32
+22:41:55.895 -> I (784) wifi:Init static rx buffer size: 1600
+22:41:55.895 -> I (794) wifi:Init static rx buffer num: 10
+22:41:55.895 -> I (794) wifi:Init dynamic rx buffer num: 32
+22:41:55.895 -> [0;32mI (804) wifi_init: rx ba win: 6[0m
+22:41:55.895 -> [0;32mI (804) wifi_init: tcpip mbox: 32[0m
+22:41:55.895 -> [0;32mI (804) wifi_init: udp mbox: 6[0m
+22:41:55.895 -> [0;32mI (814) wifi_init: tcp mbox: 6[0m
+22:41:55.895 -> [0;32mI (814) wifi_init: tcp tx win: 5744[0m
+22:41:55.895 -> [0;32mI (814) wifi_init: tcp rx win: 5744[0m
+22:41:55.895 -> [0;32mI (824) wifi_init: tcp mss: 1440[0m
+22:41:55.895 -> [0;32mI (824) wifi_init: WiFi IRAM OP enabled[0m
+22:41:55.895 -> [0;32mI (834) wifi_init: WiFi RX IRAM OP enabled[0m
+22:41:55.895 -> [0;32mI (834) phy_init: phy_version 4780,16b31a7,Sep 22 2023,20:42:16[0m
+22:41:56.002 -> I (934) wifi:mode : sta (08:b6:1f:c2:16:74) + softAP (08:b6:1f:c2:16:75)
+22:41:56.002 -> I (934) wifi:enable tsf
+22:41:56.002 -> I (934) wifi:Total power save buffer number: 16
+22:41:56.002 -> I (934) wifi:Init max length of beacon: 752/752
+22:41:56.002 -> I (944) wifi:Init max length of beacon: 752/752
+22:41:56.266 -> I (1194) wifi:Total power save buffer number: 16
+22:41:56.266 -> [0;32mI (1194) wifi_controller: AP started with SSID=ManagementAP[0m
+22:41:56.266 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:41:56.266 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:41:56.332 -> [0;32mI (1264) webserver: SPIFFS: 338599/414401 bytes used[0m
+22:41:56.332 -> [0;32mI (1274) webserver: Webserver started — 28 handlers registered.[0m
+22:41:56.332 -> [0;32mI (1274) main_task: Returned from app_main()[0m
+22:42:01.005 -> I (5944) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:42:01.005 -> I (5944) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:42:01.173 -> [0;32mI (6104) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:42:01.404 -> I (6334) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:42:03.062 -> 
+22:42:03.062 -> ***ERROR*** A stack overflow in task httpd has been detected.
+22:42:03.062 -> 
+22:42:03.062 -> 
+22:42:03.062 -> Backtrace: 0x40081bc2:0x3ffdc490 0x40092af1:0x3ffdc4b0 0x4009587e:0x3ffdc4d0 0x400941f3:0x3ffdc550 0x400959cc:0x3ffdc570 0x4009597e:0x00000000 |<-CORRUPTED
+22:42:03.062 -> 
+22:42:03.062 -> 
+22:42:03.062 -> 
+22:42:03.062 -> 
+22:42:03.062 -> ELF file SHA256: 60542ce709c89f1a
+22:42:03.062 -> 
+22:42:03.062 -> Rebooting...
+22:42:03.062 -> ets Jul 29 2019 12:21:46
+22:42:03.062 -> 
+22:42:03.062 -> rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+22:42:03.062 -> configsip: 0, SPIWP:0xee
+22:42:03.062 -> clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+22:42:03.117 -> mode:DIO, clock div:2
+22:42:03.117 -> load:0x3fff0030,len:7080
+22:42:03.117 -> load:0x40078000,len:15584
+22:42:03.117 -> load:0x40080400,len:4
+22:42:03.117 -> ho 8 tail 4 room 4
+22:42:03.117 -> load:0x40080404,len:3876
+22:42:03.117 -> entry 0x4008064c
+22:42:03.117 -> [0;32mI (31) boot: ESP-IDF v5.1.2 2nd stage bootloader[0m
+22:42:03.117 -> [0;32mI (31) boot: compile time Oct 15 2026 08:33:37[0m
+22:42:03.117 -> [0;32mI (31) boot: Multicore bootloader[0m
+22:42:03.117 -> [0;32mI (35) boot: chip revision: v3.0[0m
+22:42:03.117 -> [0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+22:42:03.117 -> [0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+22:42:03.117 -> [0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+22:42:03.117 -> [0;32mI (53) boot: Enabling RNG early entropy source...[0m
+22:42:03.164 -> [0;32mI (58) boot: Partition Table:[0m
+22:42:03.164 -> [0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+22:42:03.164 -> [0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+22:42:03.164 -> [0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+22:42:03.164 -> [0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00180000[0m
+22:42:03.164 -> [0;32mI (91) boot:  3 storage          Unknown data     01 82 00190000 00070000[0m
+22:42:03.204 -> [0;32mI (99) boot: End of partition table[0m
+22:42:03.204 -> [0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2c9f4h (182772) map[0m
+22:42:03.261 -> [0;32mI (178) esp_image: segment 1: paddr=0003ca1c vaddr=3ffbdb60 size=035fch ( 13820) load[0m
+22:42:03.261 -> [0;32mI (183) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=cc9dch (838108) map[0m
+22:42:03.560 -> [0;32mI (486) esp_image: segment 3: paddr=0010ca04 vaddr=3ffc115c size=025e4h (  9700) load[0m
+22:42:03.560 -> [0;32mI (490) esp_image: segment 4: paddr=0010eff0 vaddr=40080000 size=1fd94h (130452) load[0m
+22:42:03.626 -> [0;32mI (562) boot: Loaded app from partition at offset 0x10000[0m
+22:42:03.626 -> [0;32mI (562) boot: Disabling RNG early entropy source...[0m
+22:42:03.659 -> [0;32mI (574) cpu_start: Multicore app[0m
+22:42:03.659 -> [0;32mI (574) cpu_start: Pro cpu up.[0m
+22:42:03.659 -> [0;32mI (574) cpu_start: Starting app cpu, entry point is 0x40081518[0m
+22:42:03.659 -> [0;32mI (564) cpu_start: App cpu up.[0m
+22:42:03.659 -> [0;32mI (594) cpu_start: Pro cpu start user code[0m
+22:42:03.659 -> [0;32mI (595) cpu_start: cpu freq: 160000000 Hz[0m
+22:42:03.659 -> [0;32mI (595) cpu_start: Application information:[0m
+22:42:03.695 -> [0;32mI (599) cpu_start: Project name:     projecthydra-32[0m
+22:42:03.695 -> [0;32mI (605) cpu_start: App version:      31874bf-dirty[0m
+22:42:03.695 -> [0;32mI (610) cpu_start: Compile time:     Oct 15 2026 11:00:21[0m
+22:42:03.695 -> [0;32mI (616) cpu_start: ELF file SHA256:  60542ce709c89f1a...[0m
+22:42:03.695 -> [0;32mI (622) cpu_start: ESP-IDF:          v5.1.2[0m
+22:42:03.695 -> [0;32mI (627) cpu_start: Min chip rev:     v0.0[0m
+22:42:03.725 -> [0;32mI (632) cpu_start: Max chip rev:     v3.99 [0m
+22:42:03.725 -> [0;32mI (637) cpu_start: Chip rev:         v3.0[0m
+22:42:03.725 -> [0;32mI (642) heap_init: Initializing. RAM available for dynamic allocation:[0m
+22:42:03.725 -> [0;32mI (649) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+22:42:03.725 -> [0;32mI (655) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+22:42:03.725 -> [0;32mI (661) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+22:42:03.765 -> [0;32mI (667) heap_init: At 3FFCFC60 len 000103A0 (64 KiB): DRAM[0m
+22:42:03.765 -> [0;32mI (673) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+22:42:03.765 -> [0;32mI (680) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+22:42:03.765 -> [0;32mI (686) heap_init: At 4009FD94 len 0000026C (0 KiB): IRAM[0m
+22:42:03.765 -> [0;32mI (694) spi_flash: detected chip: winbond[0m
+22:42:03.765 -> [0;32mI (697) spi_flash: flash io: dio[0m
+22:42:03.765 -> [0;33mW (701) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+22:42:03.803 -> [0;32mI (715) coexist: coex firmware version: b6d5e8c[0m
+22:42:03.803 -> [0;32mI (720) app_start: Starting scheduler on CPU0[0m
+22:42:03.803 -> [0;32m[0;32mI (724) app_start: Starting scheduler on CPU1[0m
+22:42:03.803 -> I (724) main_task: Started on CPU0[0m
+22:42:03.803 -> [0;32mI (734) main_task: Calling app_main()[0m
+22:42:03.825 -> I (764) wifi:wifi driver task: 3ffd3d3c, prio:23, stack:6656, core=0
+22:42:03.825 -> I (764) wifi:wifi firmware version: 91b9630
+22:42:03.825 -> I (764) wifi:wifi certification version: v7.0
+22:42:03.868 -> I (764) wifi:config NVS flash: disabled
+22:42:03.868 -> I (764) wifi:config nano formating: disabled
+22:42:03.868 -> I (774) wifi:Init data frame dynamic rx buffer num: 32
+22:42:03.868 -> I (774) wifi:Init static rx mgmt buffer num: 5
+22:42:03.868 -> I (784) wifi:Init management short buffer num: 32
+22:42:03.868 -> I (784) wifi:Init dynamic tx buffer num: 32
+22:42:03.868 -> I (784) wifi:Init static rx buffer size: 1600
+22:42:03.868 -> I (794) wifi:Init static rx buffer num: 10
+22:42:03.868 -> I (794) wifi:Init dynamic rx buffer num: 32
+22:42:03.868 -> [0;32mI (804) wifi_init: rx ba win: 6[0m
+22:42:03.868 -> [0;32mI (804) wifi_init: tcpip mbox: 32[0m
+22:42:03.912 -> [0;32mI (804) wifi_init: udp mbox: 6[0m
+22:42:03.912 -> [0;32mI (814) wifi_init: tcp mbox: 6[0m
+22:42:03.912 -> [0;32mI (814) wifi_init: tcp tx win: 5744[0m
+22:42:03.912 -> [0;32mI (814) wifi_init: tcp rx win: 5744[0m
+22:42:03.912 -> [0;32mI (824) wifi_init: tcp mss: 1440[0m
+22:42:03.912 -> [0;32mI (824) wifi_init: WiFi IRAM OP enabled[0m
+22:42:03.912 -> [0;32mI (834) wifi_init: WiFi RX IRAM OP enabled[0m
+22:42:03.912 -> [0;32mI (834) phy_init: phy_version 4780,16b31a7,Sep 22 2023,20:42:16[0m
+22:42:04.024 -> I (934) wifi:mode : sta (08:b6:1f:c2:16:74) + softAP (08:b6:1f:c2:16:75)
+22:42:04.024 -> I (934) wifi:enable tsf
+22:42:04.024 -> I (934) wifi:Total power save buffer number: 16
+22:42:04.024 -> I (934) wifi:Init max length of beacon: 752/752
+22:42:04.024 -> I (934) wifi:Init max length of beacon: 752/752
+22:42:04.257 -> I (1194) wifi:Total power save buffer number: 16
+22:42:04.257 -> [0;32mI (1194) wifi_controller: AP started with SSID=ManagementAP[0m
+22:42:04.257 -> [0;32mI (1194) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:42:04.290 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:42:04.323 -> [0;32mI (1264) webserver: SPIFFS: 338599/414401 bytes used[0m
+22:42:04.356 -> [0;32mI (1264) webserver: Webserver started — 28 handlers registered.[0m
+22:42:04.356 -> [0;32mI (1264) main_task: Returned from app_main()[0m
+22:42:30.423 -> I (27324) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:42:30.423 -> I (27334) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:42:30.755 -> [0;32mI (27694) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:42:31.086 -> I (27994) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:42:31.384 -> 
+22:42:31.384 -> ***ERROR*** A stack overflow in task httpd has been detected.
+22:42:31.384 -> 
+22:42:31.384 -> 
+22:42:31.384 -> Backtrace: 0x40081bc2:0x3ffdc420 0x40092af1:0x3ffdc440 0x4009587e:0x3ffdc460 0x400941f3:0x3ffdc4e0 0x400959cc:0x3ffdc500 0x4009597e:0xffffffff |<-CORRUPTED
+22:42:31.384 -> 
+22:42:31.384 -> 
+22:42:31.384 -> 
+22:42:31.384 -> 
+22:42:31.384 -> ELF file SHA256: 60542ce709c89f1a
+22:42:31.418 -> 
+22:42:31.418 -> Rebooting...
+22:42:31.418 -> ets Jul 29 2019 12:21:46
+22:42:31.418 -> 
+22:42:31.418 -> rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+22:42:31.418 -> configsip: 0, SPIWP:0xee
+22:42:31.418 -> clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+22:42:31.418 -> mode:DIO, clock div:2
+22:42:31.418 -> load:0x3fff0030,len:7080
+22:42:31.418 -> load:0x40078000,len:15584
+22:42:31.418 -> load:0x40080400,len:4
+22:42:31.418 -> ho 8 tail 4 room 4
+22:42:31.418 -> load:0x40080404,len:3876
+22:42:31.418 -> entry 0x4008064c
+22:42:31.451 -> [0;32mI (31) boot: ESP-IDF v5.1.2 2nd stage bootloader[0m
+22:42:31.451 -> [0;32mI (31) boot: compile time Oct 15 2026 08:33:37[0m
+22:42:31.451 -> [0;32mI (31) boot: Multicore bootloader[0m
+22:42:31.451 -> [0;32mI (35) boot: chip revision: v3.0[0m
+22:42:31.451 -> [0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+22:42:31.484 -> [0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+22:42:31.484 -> [0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+22:42:31.484 -> [0;32mI (53) boot: Enabling RNG early entropy source...[0m
+22:42:31.484 -> [0;32mI (58) boot: Partition Table:[0m
+22:42:31.484 -> [0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+22:42:31.484 -> [0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+22:42:31.484 -> [0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+22:42:31.484 -> [0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00180000[0m
+22:42:31.517 -> [0;32mI (91) boot:  3 storage          Unknown data     01 82 00190000 00070000[0m
+22:42:31.517 -> [0;32mI (99) boot: End of partition table[0m
+22:42:31.517 -> [0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2c9f4h (182772) map[0m
+22:42:31.583 -> [0;32mI (178) esp_image: segment 1: paddr=0003ca1c vaddr=3ffbdb60 size=035fch ( 13820) load[0m
+22:42:31.583 -> [0;32mI (183) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=cc9dch (838108) map[0m
+22:42:31.915 -> [0;32mI (486) esp_image: segment 3: paddr=0010ca04 vaddr=3ffc115c size=025e4h (  9700) load[0m
+22:42:31.915 -> [0;32mI (490) esp_image: segment 4: paddr=0010eff0 vaddr=40080000 size=1fd94h (130452) load[0m
+22:42:31.982 -> [0;32mI (562) boot: Loaded app from partition at offset 0x10000[0m
+22:42:31.982 -> [0;32mI (562) boot: Disabling RNG early entropy source...[0m
+22:42:31.982 -> [0;32mI (574) cpu_start: Multicore app[0m
+22:42:31.982 -> [0;32mI (574) cpu_start: Pro cpu up.[0m
+22:42:31.982 -> [0;32mI (574) cpu_start: Starting app cpu, entry point is 0x40081518[0m
+22:42:31.982 -> [0;32mI (564) cpu_start: App cpu up.[0m
+22:42:32.015 -> [0;32mI (594) cpu_start: Pro cpu start user code[0m
+22:42:32.015 -> [0;32mI (595) cpu_start: cpu freq: 160000000 Hz[0m
+22:42:32.015 -> [0;32mI (595) cpu_start: Application information:[0m
+22:42:32.015 -> [0;32mI (599) cpu_start: Project name:     projecthydra-32[0m
+22:42:32.015 -> [0;32mI (605) cpu_start: App version:      31874bf-dirty[0m
+22:42:32.048 -> [0;32mI (610) cpu_start: Compile time:     Oct 15 2026 11:00:21[0m
+22:42:32.048 -> [0;32mI (616) cpu_start: ELF file SHA256:  60542ce709c89f1a...[0m
+22:42:32.048 -> [0;32mI (622) cpu_start: ESP-IDF:          v5.1.2[0m
+22:42:32.048 -> [0;32mI (627) cpu_start: Min chip rev:     v0.0[0m
+22:42:32.048 -> [0;32mI (632) cpu_start: Max chip rev:     v3.99 [0m
+22:42:32.048 -> [0;32mI (637) cpu_start: Chip rev:         v3.0[0m
+22:42:32.081 -> [0;32mI (642) heap_init: Initializing. RAM available for dynamic allocation:[0m
+22:42:32.081 -> [0;32mI (649) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+22:42:32.081 -> [0;32mI (655) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+22:42:32.081 -> [0;32mI (661) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+22:42:32.081 -> [0;32mI (667) heap_init: At 3FFCFC60 len 000103A0 (64 KiB): DRAM[0m
+22:42:32.081 -> [0;32mI (673) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+22:42:32.114 -> [0;32mI (680) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+22:42:32.114 -> [0;32mI (686) heap_init: At 4009FD94 len 0000026C (0 KiB): IRAM[0m
+22:42:32.114 -> [0;32mI (694) spi_flash: detected chip: winbond[0m
+22:42:32.114 -> [0;32mI (697) spi_flash: flash io: dio[0m
+22:42:32.114 -> [0;33mW (701) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+22:42:32.147 -> [0;32mI (715) coexist: coex firmware version: b6d5e8c[0m
+22:42:32.147 -> [0;32mI (720) app_start: Starting scheduler on CPU0[0m
+22:42:32.147 -> [0;32m[0;32mI (724) app_start: Starting scheduler on CPU1[0m
+22:42:32.147 -> I (724) main_task: Started on CPU0[0m
+22:42:32.147 -> [0;32mI (734) main_task: Calling app_main()[0m
+22:42:32.180 -> I (764) wifi:wifi driver task: 3ffd3d3c, prio:23, stack:6656, core=0
+22:42:32.180 -> I (764) wifi:wifi firmware version: 91b9630
+22:42:32.180 -> I (764) wifi:wifi certification version: v7.0
+22:42:32.180 -> I (764) wifi:config NVS flash: disabled
+22:42:32.180 -> I (764) wifi:config nano formating: disabled
+22:42:32.180 -> I (774) wifi:Init data frame dynamic rx buffer num: 32
+22:42:32.214 -> I (774) wifi:Init static rx mgmt buffer num: 5
+22:42:32.214 -> I (784) wifi:Init management short buffer num: 32
+22:42:32.214 -> I (784) wifi:Init dynamic tx buffer num: 32
+22:42:32.214 -> I (784) wifi:Init static rx buffer size: 1600
+22:42:32.214 -> I (794) wifi:Init static rx buffer num: 10
+22:42:32.214 -> I (794) wifi:Init dynamic rx buffer num: 32
+22:42:32.214 -> [0;32mI (804) wifi_init: rx ba win: 6[0m
+22:42:32.214 -> [0;32mI (804) wifi_init: tcpip mbox: 32[0m
+22:42:32.247 -> [0;32mI (804) wifi_init: udp mbox: 6[0m
+22:42:32.247 -> [0;32mI (814) wifi_init: tcp mbox: 6[0m
+22:42:32.247 -> [0;32mI (814) wifi_init: tcp tx win: 5744[0m
+22:42:32.247 -> [0;32mI (814) wifi_init: tcp rx win: 5744[0m
+22:42:32.247 -> [0;32mI (824) wifi_init: tcp mss: 1440[0m
+22:42:32.247 -> [0;32mI (824) wifi_init: WiFi IRAM OP enabled[0m
+22:42:32.247 -> [0;32mI (834) wifi_init: WiFi RX IRAM OP enabled[0m
+22:42:32.247 -> [0;32mI (834) phy_init: phy_version 4780,16b31a7,Sep 22 2023,20:42:16[0m
+22:42:32.346 -> I (934) wifi:mode : sta (08:b6:1f:c2:16:74) + softAP (08:b6:1f:c2:16:75)
+22:42:32.346 -> I (934) wifi:enable tsf
+22:42:32.346 -> I (934) wifi:Total power save buffer number: 16
+22:42:32.346 -> I (934) wifi:Init max length of beacon: 752/752
+22:42:32.346 -> I (944) wifi:Init max length of beacon: 752/752
+22:42:32.611 -> I (1194) wifi:Total power save buffer number: 16
+22:42:32.611 -> [0;32mI (1194) wifi_controller: AP started with SSID=ManagementAP[0m
+22:42:32.611 -> [0;32mI (1194) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:42:32.611 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:42:32.678 -> [0;32mI (1264) webserver: SPIFFS: 338599/414401 bytes used[0m
+22:42:32.678 -> [0;32mI (1274) webserver: Webserver started — 28 handlers registered.[0m
+22:42:32.678 -> [0;32mI (1274) main_task: Returned from app_main()[0m
+22:42:36.425 -> I (5014) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:42:36.425 -> I (5014) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:42:36.525 -> [0;32mI (5124) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:42:36.757 -> I (5334) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:42:54.931 -> [0;32mI (23514) wifi_controller/ap_scanner: Found 10 APs.[0m
+22:43:03.223 -> W (31824) wifi:[ADDBA]rx delba, code:1, delete tid:0
+22:43:22.195 -> [0;32mI (50784) main:attack_dos: Starting DoS attack on 1 targets...[0m
+22:43:22.195 -> [0;33mW (50784) wifi_controller: Stopping Management AP...[0m
+22:43:22.228 -> I (50784) wifi:station: a6:4d:d1:fe:05:5b leave, AID = 1, bss_flags is 134243, bss:0x3ffbad08
+22:43:22.228 -> I (50794) wifi:new:<3,0>, old:<3,0>, ap:<3,1>, sta:<0,0>, prof:3
+22:43:22.228 -> I (50794) wifi:<ba-del>idx:2, tid:0
+22:43:22.228 -> I (50804) wifi:mode : sta (08:b6:1f:c2:16:74)
+22:43:22.228 -> ESP_ERROR_CHECK failed: esp_err_t 0x3005 (ESP_ERR_WIFI_MODE) at 0x400e2e4f
+22:43:22.228 -> file: "./components/wifi_controller/wifi_controller.c" line 112
+22:43:22.261 -> func: wifictl_set_ap_mac
+22:43:22.261 -> expression: esp_wifi_set_mac(WIFI_IF_AP, mac_ap)
+22:43:22.261 -> 
+22:43:22.261 -> abort() was called at PC 0x40092ae7 on core 0
+22:43:22.261 -> 
+22:43:22.261 -> 
+22:43:22.261 -> Backtrace: 0x40081bc2:0x3ffd0730 0x40092af1:0x3ffd0750 0x40099c5a:0x3ffd0770 0x40092ae7:0x3ffd07e0 0x400e2e4f:0x3ffd0810 0x400d7d0b:0x3ffd0830 0x400d7a21:0x3ffd0910 0x400d7779:0x3ffd0930 0x401998dd:0x3ffd09b0 0x40199457:0x3ffd09e0 0x4019950d:0x3ffd0a20 0x4009554d:0x3ffd0a40
+22:43:22.261 -> 
+22:43:22.261 -> 
+22:43:22.261 -> 
+22:43:22.261 -> 
+22:43:22.261 -> ELF file SHA256: 60542ce709c89f1a
+22:43:22.261 -> 
+22:43:22.261 -> Rebooting...
+22:43:22.418 -> ets Jul 29 2019 12:21:46
+22:41:55.717 -> [0;32mI (637) cpu_start: Chip rev:         v3.0[0m
+22:41:55.717 -> [0;32mI (642) heap_init: Initializing. RAM available for dynamic allocation:[0m
+22:41:55.717 -> [0;32mI (649) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+22:41:55.717 -> [0;32mI (655) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+22:41:55.717 -> [0;32mI (661) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+22:41:55.772 -> [0;32mI (667) heap_init: At 3FFCFC60 len 000103A0 (64 KiB): DRAM[0m
+22:41:55.772 -> [0;32mI (673) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+22:41:55.772 -> [0;32mI (680) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+22:41:55.772 -> [0;32mI (686) heap_init: At 4009FD94 len 0000026C (0 KiB): IRAM[0m
+22:41:55.772 -> [0;32mI (694) spi_flash: detected chip: winbond[0m
+22:41:55.772 -> [0;32mI (697) spi_flash: flash io: dio[0m
+22:41:55.772 -> [0;33mW (701) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+22:41:55.772 -> [0;32mI (715) coexist: coex firmware version: b6d5e8c[0m
+22:41:55.812 -> [0;32mI (720) app_start: Starting scheduler on CPU0[0m
+22:41:55.812 -> [0;32m[0;32mI (724) app_start: Starting scheduler on CPU1[0m
+22:41:55.812 -> I (724) main_task: Started on CPU0[0m
+22:41:55.812 -> [0;32mI (734) main_task: Calling app_main()[0m
+22:41:55.839 -> I (764) wifi:wifi driver task: 3ffd3d3c, prio:23, stack:6656, core=0
+22:41:55.839 -> I (764) wifi:wifi firmware version: 91b9630
+22:41:55.839 -> I (764) wifi:wifi certification version: v7.0
+22:41:55.839 -> I (764) wifi:config NVS flash: disabled
+22:41:55.839 -> I (764) wifi:config nano formating: disabled
+22:41:55.839 -> I (774) wifi:Init data frame dynamic rx buffer num: 32
+22:41:55.839 -> I (774) wifi:Init static rx mgmt buffer num: 5
+22:41:55.839 -> I (784) wifi:Init management short buffer num: 32
+22:41:55.895 -> I (784) wifi:Init dynamic tx buffer num: 32
+22:41:55.895 -> I (784) wifi:Init static rx buffer size: 1600
+22:41:55.895 -> I (794) wifi:Init static rx buffer num: 10
+22:41:55.895 -> I (794) wifi:Init dynamic rx buffer num: 32
+22:41:55.895 -> [0;32mI (804) wifi_init: rx ba win: 6[0m
+22:41:55.895 -> [0;32mI (804) wifi_init: tcpip mbox: 32[0m
+22:41:55.895 -> [0;32mI (804) wifi_init: udp mbox: 6[0m
+22:41:55.895 -> [0;32mI (814) wifi_init: tcp mbox: 6[0m
+22:41:55.895 -> [0;32mI (814) wifi_init: tcp tx win: 5744[0m
+22:41:55.895 -> [0;32mI (814) wifi_init: tcp rx win: 5744[0m
+22:41:55.895 -> [0;32mI (824) wifi_init: tcp mss: 1440[0m
+22:41:55.895 -> [0;32mI (824) wifi_init: WiFi IRAM OP enabled[0m
+22:41:55.895 -> [0;32mI (834) wifi_init: WiFi RX IRAM OP enabled[0m
+22:41:55.895 -> [0;32mI (834) phy_init: phy_version 4780,16b31a7,Sep 22 2023,20:42:16[0m
+22:41:56.002 -> I (934) wifi:mode : sta (08:b6:1f:c2:16:74) + softAP (08:b6:1f:c2:16:75)
+22:41:56.002 -> I (934) wifi:enable tsf
+22:41:56.002 -> I (934) wifi:Total power save buffer number: 16
+22:41:56.002 -> I (934) wifi:Init max length of beacon: 752/752
+22:41:56.002 -> I (944) wifi:Init max length of beacon: 752/752
+22:41:56.266 -> I (1194) wifi:Total power save buffer number: 16
+22:41:56.266 -> [0;32mI (1194) wifi_controller: AP started with SSID=ManagementAP[0m
+22:41:56.266 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:41:56.266 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:41:56.332 -> [0;32mI (1264) webserver: SPIFFS: 338599/414401 bytes used[0m
+22:41:56.332 -> [0;32mI (1274) webserver: Webserver started — 28 handlers registered.[0m
+22:41:56.332 -> [0;32mI (1274) main_task: Returned from app_main()[0m
+22:42:01.005 -> I (5944) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:42:01.005 -> I (5944) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:42:01.173 -> [0;32mI (6104) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:42:01.404 -> I (6334) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:42:03.062 -> 
+22:42:03.062 -> ***ERROR*** A stack overflow in task httpd has been detected.
+22:42:03.062 -> 
+22:42:03.062 -> 
+22:42:03.062 -> Backtrace: 0x40081bc2:0x3ffdc490 0x40092af1:0x3ffdc4b0 0x4009587e:0x3ffdc4d0 0x400941f3:0x3ffdc550 0x400959cc:0x3ffdc570 0x4009597e:0x00000000 |<-CORRUPTED
+22:42:03.062 -> 
+22:42:03.062 -> 
+22:42:03.062 -> 
+22:42:03.062 -> 
+22:42:03.062 -> ELF file SHA256: 60542ce709c89f1a
+22:42:03.062 -> 
+22:42:03.062 -> Rebooting...
+22:42:03.062 -> ets Jul 29 2019 12:21:46
+22:42:03.062 -> 
+22:42:03.062 -> rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+22:42:03.062 -> configsip: 0, SPIWP:0xee
+22:42:03.062 -> clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+22:42:03.117 -> mode:DIO, clock div:2
+22:42:03.117 -> load:0x3fff0030,len:7080
+22:42:03.117 -> load:0x40078000,len:15584
+22:42:03.117 -> load:0x40080400,len:4
+22:42:03.117 -> ho 8 tail 4 room 4
+22:42:03.117 -> load:0x40080404,len:3876
+22:42:03.117 -> entry 0x4008064c
+22:42:03.117 -> [0;32mI (31) boot: ESP-IDF v5.1.2 2nd stage bootloader[0m
+22:42:03.117 -> [0;32mI (31) boot: compile time Oct 15 2026 08:33:37[0m
+22:42:03.117 -> [0;32mI (31) boot: Multicore bootloader[0m
+22:42:03.117 -> [0;32mI (35) boot: chip revision: v3.0[0m
+22:42:03.117 -> [0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+22:42:03.117 -> [0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+22:42:03.117 -> [0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+22:42:03.117 -> [0;32mI (53) boot: Enabling RNG early entropy source...[0m
+22:42:03.164 -> [0;32mI (58) boot: Partition Table:[0m
+22:42:03.164 -> [0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+22:42:03.164 -> [0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+22:42:03.164 -> [0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+22:42:03.164 -> [0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00180000[0m
+22:42:03.164 -> [0;32mI (91) boot:  3 storage          Unknown data     01 82 00190000 00070000[0m
+22:42:03.204 -> [0;32mI (99) boot: End of partition table[0m
+22:42:03.204 -> [0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2c9f4h (182772) map[0m
+22:42:03.261 -> [0;32mI (178) esp_image: segment 1: paddr=0003ca1c vaddr=3ffbdb60 size=035fch ( 13820) load[0m
+22:42:03.261 -> [0;32mI (183) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=cc9dch (838108) map[0m
+22:42:03.560 -> [0;32mI (486) esp_image: segment 3: paddr=0010ca04 vaddr=3ffc115c size=025e4h (  9700) load[0m
+22:42:03.560 -> [0;32mI (490) esp_image: segment 4: paddr=0010eff0 vaddr=40080000 size=1fd94h (130452) load[0m
+22:42:03.626 -> [0;32mI (562) boot: Loaded app from partition at offset 0x10000[0m
+22:42:03.626 -> [0;32mI (562) boot: Disabling RNG early entropy source...[0m
+22:42:03.659 -> [0;32mI (574) cpu_start: Multicore app[0m
+22:42:03.659 -> [0;32mI (574) cpu_start: Pro cpu up.[0m
+22:42:03.659 -> [0;32mI (574) cpu_start: Starting app cpu, entry point is 0x40081518[0m
+22:42:03.659 -> [0;32mI (564) cpu_start: App cpu up.[0m
+22:42:03.659 -> [0;32mI (594) cpu_start: Pro cpu start user code[0m
+22:42:03.659 -> [0;32mI (595) cpu_start: cpu freq: 160000000 Hz[0m
+22:42:03.659 -> [0;32mI (595) cpu_start: Application information:[0m
+22:42:03.695 -> [0;32mI (599) cpu_start: Project name:     projecthydra-32[0m
+22:42:03.695 -> [0;32mI (605) cpu_start: App version:      31874bf-dirty[0m
+22:42:03.695 -> [0;32mI (610) cpu_start: Compile time:     Oct 15 2026 11:00:21[0m
+22:42:03.695 -> [0;32mI (616) cpu_start: ELF file SHA256:  60542ce709c89f1a...[0m
+22:42:03.695 -> [0;32mI (622) cpu_start: ESP-IDF:          v5.1.2[0m
+22:42:03.695 -> [0;32mI (627) cpu_start: Min chip rev:     v0.0[0m
+22:42:03.725 -> [0;32mI (632) cpu_start: Max chip rev:     v3.99 [0m
+22:42:03.725 -> [0;32mI (637) cpu_start: Chip rev:         v3.0[0m
+22:42:03.725 -> [0;32mI (642) heap_init: Initializing. RAM available for dynamic allocation:[0m
+22:42:03.725 -> [0;32mI (649) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+22:42:03.725 -> [0;32mI (655) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+22:42:03.725 -> [0;32mI (661) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+22:42:03.765 -> [0;32mI (667) heap_init: At 3FFCFC60 len 000103A0 (64 KiB): DRAM[0m
+22:42:03.765 -> [0;32mI (673) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+22:42:03.765 -> [0;32mI (680) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+22:42:03.765 -> [0;32mI (686) heap_init: At 4009FD94 len 0000026C (0 KiB): IRAM[0m
+22:42:03.765 -> [0;32mI (694) spi_flash: detected chip: winbond[0m
+22:42:03.765 -> [0;32mI (697) spi_flash: flash io: dio[0m
+22:42:03.765 -> [0;33mW (701) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+22:42:03.803 -> [0;32mI (715) coexist: coex firmware version: b6d5e8c[0m
+22:42:03.803 -> [0;32mI (720) app_start: Starting scheduler on CPU0[0m
+22:42:03.803 -> [0;32m[0;32mI (724) app_start: Starting scheduler on CPU1[0m
+22:42:03.803 -> I (724) main_task: Started on CPU0[0m
+22:42:03.803 -> [0;32mI (734) main_task: Calling app_main()[0m
+22:42:03.825 -> I (764) wifi:wifi driver task: 3ffd3d3c, prio:23, stack:6656, core=0
+22:42:03.825 -> I (764) wifi:wifi firmware version: 91b9630
+22:42:03.825 -> I (764) wifi:wifi certification version: v7.0
+22:42:03.868 -> I (764) wifi:config NVS flash: disabled
+22:42:03.868 -> I (764) wifi:config nano formating: disabled
+22:42:03.868 -> I (774) wifi:Init data frame dynamic rx buffer num: 32
+22:42:03.868 -> I (774) wifi:Init static rx mgmt buffer num: 5
+22:42:03.868 -> I (784) wifi:Init management short buffer num: 32
+22:42:03.868 -> I (784) wifi:Init dynamic tx buffer num: 32
+22:42:03.868 -> I (784) wifi:Init static rx buffer size: 1600
+22:42:03.868 -> I (794) wifi:Init static rx buffer num: 10
+22:42:03.868 -> I (794) wifi:Init dynamic rx buffer num: 32
+22:42:03.868 -> [0;32mI (804) wifi_init: rx ba win: 6[0m
+22:42:03.868 -> [0;32mI (804) wifi_init: tcpip mbox: 32[0m
+22:42:03.912 -> [0;32mI (804) wifi_init: udp mbox: 6[0m
+22:42:03.912 -> [0;32mI (814) wifi_init: tcp mbox: 6[0m
+22:42:03.912 -> [0;32mI (814) wifi_init: tcp tx win: 5744[0m
+22:42:03.912 -> [0;32mI (814) wifi_init: tcp rx win: 5744[0m
+22:42:03.912 -> [0;32mI (824) wifi_init: tcp mss: 1440[0m
+22:42:03.912 -> [0;32mI (824) wifi_init: WiFi IRAM OP enabled[0m
+22:42:03.912 -> [0;32mI (834) wifi_init: WiFi RX IRAM OP enabled[0m
+22:42:03.912 -> [0;32mI (834) phy_init: phy_version 4780,16b31a7,Sep 22 2023,20:42:16[0m
+22:42:04.024 -> I (934) wifi:mode : sta (08:b6:1f:c2:16:74) + softAP (08:b6:1f:c2:16:75)
+22:42:04.024 -> I (934) wifi:enable tsf
+22:42:04.024 -> I (934) wifi:Total power save buffer number: 16
+22:42:04.024 -> I (934) wifi:Init max length of beacon: 752/752
+22:42:04.024 -> I (934) wifi:Init max length of beacon: 752/752
+22:42:04.257 -> I (1194) wifi:Total power save buffer number: 16
+22:42:04.257 -> [0;32mI (1194) wifi_controller: AP started with SSID=ManagementAP[0m
+22:42:04.257 -> [0;32mI (1194) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:42:04.290 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:42:04.323 -> [0;32mI (1264) webserver: SPIFFS: 338599/414401 bytes used[0m
+22:42:04.356 -> [0;32mI (1264) webserver: Webserver started — 28 handlers registered.[0m
+22:42:04.356 -> [0;32mI (1264) main_task: Returned from app_main()[0m
+22:42:30.423 -> I (27324) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:42:30.423 -> I (27334) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:42:30.755 -> [0;32mI (27694) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:42:31.086 -> I (27994) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:42:31.384 -> 
+22:42:31.384 -> ***ERROR*** A stack overflow in task httpd has been detected.
+22:42:31.384 -> 
+22:42:31.384 -> 
+22:42:31.384 -> Backtrace: 0x40081bc2:0x3ffdc420 0x40092af1:0x3ffdc440 0x4009587e:0x3ffdc460 0x400941f3:0x3ffdc4e0 0x400959cc:0x3ffdc500 0x4009597e:0xffffffff |<-CORRUPTED
+22:42:31.384 -> 
+22:42:31.384 -> 
+22:42:31.384 -> 
+22:42:31.384 -> 
+22:42:31.384 -> ELF file SHA256: 60542ce709c89f1a
+22:42:31.418 -> 
+22:42:31.418 -> Rebooting...
+22:42:31.418 -> ets Jul 29 2019 12:21:46
+22:42:31.418 -> 
+22:42:31.418 -> rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+22:42:31.418 -> configsip: 0, SPIWP:0xee
+22:42:31.418 -> clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+22:42:31.418 -> mode:DIO, clock div:2
+22:42:31.418 -> load:0x3fff0030,len:7080
+22:42:31.418 -> load:0x40078000,len:15584
+22:42:31.418 -> load:0x40080400,len:4
+22:42:31.418 -> ho 8 tail 4 room 4
+22:42:31.418 -> load:0x40080404,len:3876
+22:42:31.418 -> entry 0x4008064c
+22:42:31.451 -> [0;32mI (31) boot: ESP-IDF v5.1.2 2nd stage bootloader[0m
+22:42:31.451 -> [0;32mI (31) boot: compile time Oct 15 2026 08:33:37[0m
+22:42:31.451 -> [0;32mI (31) boot: Multicore bootloader[0m
+22:42:31.451 -> [0;32mI (35) boot: chip revision: v3.0[0m
+22:42:31.451 -> [0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+22:42:31.484 -> [0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+22:42:31.484 -> [0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+22:42:31.484 -> [0;32mI (53) boot: Enabling RNG early entropy source...[0m
+22:42:31.484 -> [0;32mI (58) boot: Partition Table:[0m
+22:42:31.484 -> [0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+22:42:31.484 -> [0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+22:42:31.484 -> [0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+22:42:31.484 -> [0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00180000[0m
+22:42:31.517 -> [0;32mI (91) boot:  3 storage          Unknown data     01 82 00190000 00070000[0m
+22:42:31.517 -> [0;32mI (99) boot: End of partition table[0m
+22:42:31.517 -> [0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2c9f4h (182772) map[0m
+22:42:31.583 -> [0;32mI (178) esp_image: segment 1: paddr=0003ca1c vaddr=3ffbdb60 size=035fch ( 13820) load[0m
+22:42:31.583 -> [0;32mI (183) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=cc9dch (838108) map[0m
+22:42:31.915 -> [0;32mI (486) esp_image: segment 3: paddr=0010ca04 vaddr=3ffc115c size=025e4h (  9700) load[0m
+22:42:31.915 -> [0;32mI (490) esp_image: segment 4: paddr=0010eff0 vaddr=40080000 size=1fd94h (130452) load[0m
+22:42:31.982 -> [0;32mI (562) boot: Loaded app from partition at offset 0x10000[0m
+22:42:31.982 -> [0;32mI (562) boot: Disabling RNG early entropy source...[0m
+22:42:31.982 -> [0;32mI (574) cpu_start: Multicore app[0m
+22:42:31.982 -> [0;32mI (574) cpu_start: Pro cpu up.[0m
+22:42:31.982 -> [0;32mI (574) cpu_start: Starting app cpu, entry point is 0x40081518[0m
+22:42:31.982 -> [0;32mI (564) cpu_start: App cpu up.[0m
+22:42:32.015 -> [0;32mI (594) cpu_start: Pro cpu start user code[0m
+22:42:32.015 -> [0;32mI (595) cpu_start: cpu freq: 160000000 Hz[0m
+22:42:32.015 -> [0;32mI (595) cpu_start: Application information:[0m
+22:42:32.015 -> [0;32mI (599) cpu_start: Project name:     projecthydra-32[0m
+22:42:32.015 -> [0;32mI (605) cpu_start: App version:      31874bf-dirty[0m
+22:42:32.048 -> [0;32mI (610) cpu_start: Compile time:     Oct 15 2026 11:00:21[0m
+22:42:32.048 -> [0;32mI (616) cpu_start: ELF file SHA256:  60542ce709c89f1a...[0m
+22:42:32.048 -> [0;32mI (622) cpu_start: ESP-IDF:          v5.1.2[0m
+22:42:32.048 -> [0;32mI (627) cpu_start: Min chip rev:     v0.0[0m
+22:42:32.048 -> [0;32mI (632) cpu_start: Max chip rev:     v3.99 [0m
+22:42:32.048 -> [0;32mI (637) cpu_start: Chip rev:         v3.0[0m
+22:42:32.081 -> [0;32mI (642) heap_init: Initializing. RAM available for dynamic allocation:[0m
+22:42:32.081 -> [0;32mI (649) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+22:42:32.081 -> [0;32mI (655) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+22:42:32.081 -> [0;32mI (661) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+22:42:32.081 -> [0;32mI (667) heap_init: At 3FFCFC60 len 000103A0 (64 KiB): DRAM[0m
+22:42:32.081 -> [0;32mI (673) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+22:42:32.114 -> [0;32mI (680) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+22:42:32.114 -> [0;32mI (686) heap_init: At 4009FD94 len 0000026C (0 KiB): IRAM[0m
+22:42:32.114 -> [0;32mI (694) spi_flash: detected chip: winbond[0m
+22:42:32.114 -> [0;32mI (697) spi_flash: flash io: dio[0m
+22:42:32.114 -> [0;33mW (701) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+22:42:32.147 -> [0;32mI (715) coexist: coex firmware version: b6d5e8c[0m
+22:42:32.147 -> [0;32mI (720) app_start: Starting scheduler on CPU0[0m
+22:42:32.147 -> [0;32m[0;32mI (724) app_start: Starting scheduler on CPU1[0m
+22:42:32.147 -> I (724) main_task: Started on CPU0[0m
+22:42:32.147 -> [0;32mI (734) main_task: Calling app_main()[0m
+22:42:32.180 -> I (764) wifi:wifi driver task: 3ffd3d3c, prio:23, stack:6656, core=0
+22:42:32.180 -> I (764) wifi:wifi firmware version: 91b9630
+22:42:32.180 -> I (764) wifi:wifi certification version: v7.0
+22:42:32.180 -> I (764) wifi:config NVS flash: disabled
+22:42:32.180 -> I (764) wifi:config nano formating: disabled
+22:42:32.180 -> I (774) wifi:Init data frame dynamic rx buffer num: 32
+22:42:32.214 -> I (774) wifi:Init static rx mgmt buffer num: 5
+22:42:32.214 -> I (784) wifi:Init management short buffer num: 32
+22:42:32.214 -> I (784) wifi:Init dynamic tx buffer num: 32
+22:42:32.214 -> I (784) wifi:Init static rx buffer size: 1600
+22:42:32.214 -> I (794) wifi:Init static rx buffer num: 10
+22:42:32.214 -> I (794) wifi:Init dynamic rx buffer num: 32
+22:42:32.214 -> [0;32mI (804) wifi_init: rx ba win: 6[0m
+22:42:32.214 -> [0;32mI (804) wifi_init: tcpip mbox: 32[0m
+22:42:32.247 -> [0;32mI (804) wifi_init: udp mbox: 6[0m
+22:42:32.247 -> [0;32mI (814) wifi_init: tcp mbox: 6[0m
+22:42:32.247 -> [0;32mI (814) wifi_init: tcp tx win: 5744[0m
+22:42:32.247 -> [0;32mI (814) wifi_init: tcp rx win: 5744[0m
+22:42:32.247 -> [0;32mI (824) wifi_init: tcp mss: 1440[0m
+22:42:32.247 -> [0;32mI (824) wifi_init: WiFi IRAM OP enabled[0m
+22:42:32.247 -> [0;32mI (834) wifi_init: WiFi RX IRAM OP enabled[0m
+22:42:32.247 -> [0;32mI (834) phy_init: phy_version 4780,16b31a7,Sep 22 2023,20:42:16[0m
+22:42:32.346 -> I (934) wifi:mode : sta (08:b6:1f:c2:16:74) + softAP (08:b6:1f:c2:16:75)
+22:42:32.346 -> I (934) wifi:enable tsf
+22:42:32.346 -> I (934) wifi:Total power save buffer number: 16
+22:42:32.346 -> I (934) wifi:Init max length of beacon: 752/752
+22:42:32.346 -> I (944) wifi:Init max length of beacon: 752/752
+22:42:32.611 -> I (1194) wifi:Total power save buffer number: 16
+22:42:32.611 -> [0;32mI (1194) wifi_controller: AP started with SSID=ManagementAP[0m
+22:42:32.611 -> [0;32mI (1194) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:42:32.611 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:42:32.678 -> [0;32mI (1264) webserver: SPIFFS: 338599/414401 bytes used[0m
+22:42:32.678 -> [0;32mI (1274) webserver: Webserver started — 28 handlers registered.[0m
+22:42:32.678 -> [0;32mI (1274) main_task: Returned from app_main()[0m
+22:42:36.425 -> I (5014) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:42:36.425 -> I (5014) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:42:36.525 -> [0;32mI (5124) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:42:36.757 -> I (5334) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:42:54.931 -> [0;32mI (23514) wifi_controller/ap_scanner: Found 10 APs.[0m
+22:43:03.223 -> W (31824) wifi:[ADDBA]rx delba, code:1, delete tid:0
+22:43:22.195 -> [0;32mI (50784) main:attack_dos: Starting DoS attack on 1 targets...[0m
+22:43:22.195 -> [0;33mW (50784) wifi_controller: Stopping Management AP...[0m
+22:43:22.228 -> I (50784) wifi:station: a6:4d:d1:fe:05:5b leave, AID = 1, bss_flags is 134243, bss:0x3ffbad08
+22:43:22.228 -> I (50794) wifi:new:<3,0>, old:<3,0>, ap:<3,1>, sta:<0,0>, prof:3
+22:43:22.228 -> I (50794) wifi:<ba-del>idx:2, tid:0
+22:43:22.228 -> I (50804) wifi:mode : sta (08:b6:1f:c2:16:74)
+22:43:22.228 -> ESP_ERROR_CHECK failed: esp_err_t 0x3005 (ESP_ERR_WIFI_MODE) at 0x400e2e4f
+22:43:22.228 -> file: "./components/wifi_controller/wifi_controller.c" line 112
+22:43:22.261 -> func: wifictl_set_ap_mac
+22:43:22.261 -> expression: esp_wifi_set_mac(WIFI_IF_AP, mac_ap)
+22:43:22.261 -> 
+22:43:22.261 -> abort() was called at PC 0x40092ae7 on core 0
+22:43:22.261 -> 
+22:43:22.261 -> 
+22:43:22.261 -> Backtrace: 0x40081bc2:0x3ffd0730 0x40092af1:0x3ffd0750 0x40099c5a:0x3ffd0770 0x40092ae7:0x3ffd07e0 0x400e2e4f:0x3ffd0810 0x400d7d0b:0x3ffd0830 0x400d7a21:0x3ffd0910 0x400d7779:0x3ffd0930 0x401998dd:0x3ffd09b0 0x40199457:0x3ffd09e0 0x4019950d:0x3ffd0a20 0x4009554d:0x3ffd0a40
+22:43:22.261 -> 
+22:43:22.261 -> 
+22:43:22.261 -> 
+22:43:22.261 -> 
+22:43:22.261 -> ELF file SHA256: 60542ce709c89f1a
+22:43:22.261 -> 
+22:43:22.261 -> Rebooting...
+22:43:22.418 -> ets Jul 29 2019 12:21:468
+22:43:22.418 -> rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+22:43:22.418 -> configsip: 0, SPIWP:0xee
+22:43:22.418 -> clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+22:43:22.418 -> mode:DIO, clock div:2
+22:43:22.418 -> load:0x3fff0030,len:7080
+22:43:22.418 -> load:0x40078000,len:15584
+22:43:22.418 -> load:0x40080400,len:4
+22:43:22.418 -> ho 8 tail 4 room 4
+22:43:22.418 -> load:0x40080404,len:3876
+22:43:22.418 -> entry 0x4008064c
+22:43:22.418 -> [0;32mI (31) boot: ESP-IDF v5.1.2 2nd stage bootloader[0m
+22:43:22.418 -> [0;32mI (31) boot: compile time Oct 15 2026 08:33:37[0m
+22:43:22.418 -> [0;32mI (31) boot: Multicore bootloader[0m
+22:43:22.418 -> [0;32mI (35) boot: chip revision: v3.0[0m
+22:43:22.418 -> [0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+22:43:22.418 -> [0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+22:43:22.418 -> [0;32mI (48) boot.esp32: SPI Flash Size : 2MB[0m
+22:43:22.418 -> [0;32mI (53) boot: Enabling RNG early entropy source...[0m
+22:43:22.418 -> [0;32mI (58) boot: Partition Table:[0m
+22:43:22.418 -> [0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+22:43:22.418 -> [0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+22:43:22.418 -> [0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+22:43:22.418 -> [0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00180000[0m
+22:43:22.418 -> [0;32mI (91) boot:  3 storage          Unknown data     01 82 00190000 00070000[0m
+22:43:22.418 -> [0;32mI (99) boot: End of partition table[0m
+22:43:22.418 -> [0;32mI (103) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2c9f4h (182772) map[0m
+22:43:22.461 -> [0;32mI (178) esp_image: segment 1: paddr=0003ca1c vaddr=3ffbdb60 size=035fch ( 13820) load[0m
+22:43:22.461 -> [0;32mI (183) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=cc9dch (838108) map[0m
+22:43:22.761 -> [0;32mI (486) esp_image: segment 3: paddr=0010ca04 vaddr=3ffc115c size=025e4h (  9700) load[0m
+22:43:22.761 -> [0;32mI (490) esp_image: segment 4: paddr=0010eff0 vaddr=40080000 size=1fd94h (130452) load[0m
+22:43:22.861 -> [0;32mI (562) boot: Loaded app from partition at offset 0x10000[0m
+22:43:22.861 -> [0;32mI (562) boot: Disabling RNG early entropy source...[0m
+22:43:22.861 -> [0;32mI (574) cpu_start: Multicore app[0m
+22:43:22.861 -> [0;32mI (574) cpu_start: Pro cpu up.[0m
+22:43:22.861 -> [0;32mI (574) cpu_start: Starting app cpu, entry point is 0x40081518[0m
+22:43:22.861 -> [0;32mI (564) cpu_start: App cpu up.[0m
+22:43:22.894 -> [0;32mI (594) cpu_start: Pro cpu start user code[0m
+22:43:22.894 -> [0;32mI (595) cpu_start: cpu freq: 160000000 Hz[0m
+22:43:22.894 -> [0;32mI (595) cpu_start: Application information:[0m
+22:43:22.894 -> [0;32mI (599) cpu_start: Project name:     projecthydra-32[0m
+22:43:22.894 -> [0;32mI (605) cpu_start: App version:      31874bf-dirty[0m
+22:43:22.894 -> [0;32mI (610) cpu_start: Compile time:     Oct 15 2026 11:00:21[0m
+22:43:22.894 -> [0;32mI (616) cpu_start: ELF file SHA256:  60542ce709c89f1a...[0m
+22:43:22.929 -> [0;32mI (622) cpu_start: ESP-IDF:          v5.1.2[0m
+22:43:22.929 -> [0;32mI (627) cpu_start: Min chip rev:     v0.0[0m
+22:43:22.929 -> [0;32mI (632) cpu_start: Max chip rev:     v3.99 [0m
+22:43:22.929 -> [0;32mI (637) cpu_start: Chip rev:         v3.0[0m
+22:43:22.929 -> [0;32mI (642) heap_init: Initializing. RAM available for dynamic allocation:[0m
+22:43:22.929 -> [0;32mI (649) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+22:43:22.961 -> [0;32mI (655) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+22:43:22.961 -> [0;32mI (661) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+22:43:22.961 -> [0;32mI (667) heap_init: At 3FFCFC60 len 000103A0 (64 KiB): DRAM[0m
+22:43:22.961 -> [0;32mI (673) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+22:43:22.961 -> [0;32mI (680) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+22:43:22.995 -> [0;32mI (686) heap_init: At 4009FD94 len 0000026C (0 KiB): IRAM[0m
+22:43:22.995 -> [0;32mI (694) spi_flash: detected chip: winbond[0m
+22:43:22.995 -> [0;32mI (697) spi_flash: flash io: dio[0m
+22:43:22.995 -> [0;33mW (701) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+22:43:22.995 -> [0;32mI (715) coexist: coex firmware version: b6d5e8c[0m
+22:43:23.028 -> [0;32mI (720) app_start: Starting scheduler on CPU0[0m
+22:43:23.028 -> [0;32m[0;32mI (724) app_start: Starting scheduler on CPU1[0m
+22:43:23.028 -> I (724) main_task: Started on CPU0[0m
+22:43:23.028 -> [0;32mI (734) main_task: Calling app_main()[0m
+22:43:23.063 -> I (764) wifi:wifi driver task: 3ffd3d3c, prio:23, stack:6656, core=0
+22:43:23.063 -> I (764) wifi:wifi firmware version: 91b9630
+22:43:23.063 -> I (764) wifi:wifi certification version: v7.0
+22:43:23.063 -> I (764) wifi:config NVS flash: disabled
+22:43:23.063 -> I (764) wifi:config nano formating: disabled
+22:43:23.063 -> I (774) wifi:Init data frame dynamic rx buffer num: 32
+22:43:23.063 -> I (774) wifi:Init static rx mgmt buffer num: 5
+22:43:23.063 -> I (784) wifi:Init management short buffer num: 32
+22:43:23.096 -> I (784) wifi:Init dynamic tx buffer num: 32
+22:43:23.096 -> I (784) wifi:Init static rx buffer size: 1600
+22:43:23.096 -> I (794) wifi:Init static rx buffer num: 10
+22:43:23.096 -> I (794) wifi:Init dynamic rx buffer num: 32
+22:43:23.096 -> [0;32mI (804) wifi_init: rx ba win: 6[0m
+22:43:23.096 -> [0;32mI (804) wifi_init: tcpip mbox: 32[0m
+22:43:23.096 -> [0;32mI (804) wifi_init: udp mbox: 6[0m
+22:43:23.096 -> [0;32mI (814) wifi_init: tcp mbox: 6[0m
+22:43:23.096 -> [0;32mI (814) wifi_init: tcp tx win: 5744[0m
+22:43:23.130 -> [0;32mI (814) wifi_init: tcp rx win: 5744[0m
+22:43:23.130 -> [0;32mI (824) wifi_init: tcp mss: 1440[0m
+22:43:23.130 -> [0;32mI (824) wifi_init: WiFi IRAM OP enabled[0m
+22:43:23.130 -> [0;32mI (834) wifi_init: WiFi RX IRAM OP enabled[0m
+22:43:23.130 -> [0;32mI (834) phy_init: phy_version 4780,16b31a7,Sep 22 2023,20:42:16[0m
+22:43:23.229 -> I (934) wifi:mode : sta (08:b6:1f:c2:16:74) + softAP (08:b6:1f:c2:16:75)
+22:43:23.229 -> I (934) wifi:enable tsf
+22:43:23.229 -> I (934) wifi:Total power save buffer number: 16
+22:43:23.229 -> I (934) wifi:Init max length of beacon: 752/752
+22:43:23.229 -> I (934) wifi:Init max length of beacon: 752/752
+22:43:23.494 -> I (1194) wifi:Total power save buffer number: 16
+22:43:23.494 -> [0;32mI (1194) wifi_controller: AP started with SSID=ManagementAP[0m
+22:43:23.494 -> [0;32mI (1194) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:43:23.494 -> [0;32mI (1204) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+22:43:23.560 -> [0;32mI (1264) webserver: SPIFFS: 338599/414401 bytes used[0m
+22:43:23.560 -> [0;32mI (1274) webserver: Webserver started — 28 handlers registered.[0m
+22:43:23.560 -> [0;32mI (1274) main_task: Returned from app_main()[0m
+22:43:43.696 -> I (21414) wifi:new:<3,0>, old:<3,1>, ap:<3,1>, sta:<0,0>, prof:3
+22:43:43.696 -> I (21414) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+22:43:44.062 -> [0;32mI (21774) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+22:43:44.295 -> I (22004) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+22:44:05.918 -> W (43624) wifi:[ADDBA]rx delba, code:1, delete tid:0
+22:46:19.614 -> [0;32mI (177314) wifi_controller/ap_scanner: Found 9 APs.[0m
+22:47:20.946 -> [0;32mI (238634) beacon_spam: Beacon spam started. Mode: 2[0m
+22:48:04.439 -> W (282144) wifi:[ADDBA]rx delba, code:1, delete tid:0
+22:48:19.106 -> I (296804) wifi:<ba-add>idx:3 (ifx:1, a6:4d:d1:fe:05:5b), tid:3, ssn:16, winSize:64
+22:48:24.684 -> W (302394) wifi:[ADDBA]rx delba, code:1, delete tid:0
+22:49:20.917 -> [0;32mI (358634) beacon_spam: Beacon spam stopped.[0m
+22:54:18.321 -> W (656014) wifi:[ADDBA]rx delba, code:1, delete tid:0
+23:04:07.606 -> W (1245294) wifi:[ADDBA]rx delba, code:1, delete tid:0
+23:04:21.003 -> [0;32mI (1258694) wifi_controller/ap_scanner: Found 10 APs.[0m
+23:04:24.299 -> [0;32mI (1262004) wifi_controller/ap_scanner: Found 10 APs.[0m
+23:04:47.648 -> [0;32mI (1285334) wifi_controller/ap_scanner: Found 10 APs.[0m
+23:04:51.519 -> W (1289224) wifi:[ADDBA]rx delba, code:1, delete tid:0
+23:05:14.798 -> [0;32mI (1312504) main:attack_pmkid: Starting PMKID attack...[0m
+23:05:14.798 -> [0;32mI (1312504) sniffer: Starting promiscuous mode...[0m
+23:05:14.840 -> I (1312504) wifi:station: a6:4d:d1:fe:05:5b leave, AID = 1, bss_flags is 134243, bss:0x3ffbad08
+23:05:14.840 -> I (1312514) wifi:new:<3,0>, old:<3,0>, ap:<3,1>, sta:<0,0>, prof:3
+23:05:14.840 -> I (1312514) wifi:<ba-del>idx:2, tid:0
+23:05:14.840 -> I (1312524) wifi:<ba-del>idx:3, tid:3
+23:05:14.840 -> I (1312524) wifi:ic_enable_sniffer
+23:05:14.840 -> [0;32mI (1312524) frame_analyzer: Frame analysis started...[0m
+23:05:28.760 -> I (1326454) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:05:28.760 -> I (1326454) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:05:32.777 -> I (1330474) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe1ee4
+23:05:32.777 -> I (1330484) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:05:41.399 -> I (1339094) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:05:41.399 -> I (1339094) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:05:44.732 -> I (1342434) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:12, winSize:64
+23:05:45.886 -> W (1343584) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:05:45.886 -> I (1343594) wifi:<ba-del>idx:2, tid:0
+23:05:49.566 -> I (1347274) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:21, winSize:64
+23:05:49.651 -> W (1347354) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:05:49.651 -> I (1347354) wifi:<ba-del>idx:2, tid:0
+23:05:52.851 -> I (1350544) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe1ee4
+23:05:52.851 -> I (1350544) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:06:06.269 -> I (1363974) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:06:06.269 -> I (1363974) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:06:07.329 -> I (1365034) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:06:07.329 -> I (1365034) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:06:11.360 -> I (1369064) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 34212962, bss:0x3ffe1ee4
+23:06:11.360 -> I (1369064) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:06:14.379 -> I (1372084) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:06:14.379 -> I (1372084) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:06:26.974 -> I (1384674) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe1ee4
+23:06:26.974 -> I (1384674) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:06:27.559 -> I (1385264) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:06:27.559 -> I (1385264) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:06:33.572 -> I (1391264) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:13, winSize:64
+23:06:34.788 -> [0;32mI (1392464) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:06:39.372 -> [0;32mI (1397074) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:06:44.004 -> [0;32mI (1401674) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:06:44.195 -> I (1401894) wifi:<ba-add>idx:3 (ifx:1, b0:dc:ef:81:28:06), tid:7, ssn:3, winSize:64
+23:08:44.079 -> W (1521764) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:08:44.079 -> I (1521764) wifi:<ba-del>idx:2, tid:0
+23:08:44.079 -> W (1521774) wifi:[ADDBA]rx delba, code:37, delete tid:7
+23:08:44.079 -> I (1521774) wifi:<ba-del>idx:3, tid:7
+23:08:49.292 -> I (1526984) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:277, winSize:64
+23:24:25.570 -> [0;33mW (2463244) httpd_txrx: httpd_sock_err: error in recv : 113[0m
+23:25:39.313 -> W (2536994) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:25:39.313 -> I (2536994) wifi:<ba-del>idx:2, tid:0
+23:25:40.493 -> I (2538184) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe1ee4
+23:25:40.493 -> I (2538184) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:25:41.181 -> I (2538874) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:25:41.181 -> I (2538874) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:25:42.468 -> I (2540144) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:25:42.468 -> I (2540144) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:25:45.306 -> I (2542994) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:25:45.306 -> I (2542994) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:32:21.496 -> I (2939174) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:32:21.496 -> I (2939174) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:32:27.808 -> [0;32mI (2945484) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:32:29.341 -> I (2947004) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:14, winSize:64
+23:32:31.811 -> [0;32mI (2949494) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:32:35.876 -> [0;32mI (2953564) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:32:36.178 -> I (2953844) wifi:<ba-add>idx:3 (ifx:1, b0:dc:ef:81:28:06), tid:7, ssn:3, winSize:64
+23:32:49.203 -> W (2966874) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:32:49.203 -> I (2966874) wifi:<ba-del>idx:2, tid:0
+23:32:49.203 -> W (2966894) wifi:[ADDBA]rx delba, code:37, delete tid:7
+23:32:49.203 -> I (2966894) wifi:<ba-del>idx:3, tid:7
+23:32:50.497 -> I (2968154) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:32:50.497 -> I (2968154) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:33:36.468 -> I (3014144) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:33:36.468 -> I (3014144) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:33:40.486 -> I (3018164) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:33:40.486 -> I (3018164) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:33:43.243 -> I (3020914) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:33:43.243 -> I (3020914) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:33:47.011 -> I (3024684) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:33:47.011 -> I (3024684) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:33:54.707 -> I (3032384) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:33:54.707 -> I (3032384) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:34:02.135 -> I (3039804) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:12, winSize:64
+23:34:14.579 -> W (3052244) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:34:14.579 -> I (3052244) wifi:<ba-del>idx:2, tid:0
+23:34:14.746 -> I (3052434) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:34:14.746 -> I (3052434) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:34:20.975 -> I (3058634) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:34:20.975 -> I (3058634) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:34:23.812 -> I (3061494) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:34:23.812 -> I (3061494) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:34:53.189 -> I (3090874) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:34:53.189 -> I (3090874) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:34:57.210 -> I (3094894) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:34:57.210 -> I (3094894) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:35:29.315 -> I (3127004) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:35:29.315 -> I (3127004) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:35:33.354 -> I (3131024) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:35:33.354 -> I (3131034) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:35:43.509 -> I (3141184) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:35:43.509 -> I (3141184) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:35:45.876 -> [0;32mI (3143554) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:35:47.240 -> I (3144924) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:35:47.240 -> I (3144924) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:35:47.772 -> I (3145434) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:35:47.772 -> I (3145434) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:35:51.773 -> I (3149464) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:35:51.773 -> I (3149464) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:36:10.526 -> I (3168214) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:36:10.526 -> I (3168214) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:36:22.125 -> I (3179784) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:13, winSize:64
+23:36:30.977 -> I (3188654) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:36:30.977 -> I (3188654) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:36:30.977 -> I (3188654) wifi:<ba-del>idx:2, tid:0
+23:36:31.508 -> I (3189194) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:36:31.508 -> I (3189194) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:36:32.802 -> [0;32mI (3190484) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:36:33.865 -> I (3191554) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:19, winSize:64
+23:36:36.790 -> W (3194454) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:36:36.790 -> I (3194454) wifi:<ba-del>idx:2, tid:0
+23:36:38.324 -> I (3195994) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:36:38.324 -> I (3195994) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:36:53.036 -> I (3210714) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:36:53.036 -> I (3210714) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:36:57.056 -> I (3214744) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:36:57.056 -> I (3214744) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:37:10.063 -> I (3227724) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:37:10.063 -> I (3227724) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:37:12.928 -> I (3230594) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:37:12.928 -> I (3230594) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:37:22.175 -> I (3239854) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:37:22.175 -> I (3239854) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:37:26.227 -> I (3243884) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:37:26.227 -> I (3243884) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:37:32.939 -> I (3250614) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:37:32.939 -> I (3250614) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:37:36.960 -> I (3254634) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:37:36.960 -> I (3254634) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:37:45.022 -> I (3262674) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:37:45.022 -> I (3262684) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:37:54.095 -> I (3271774) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:37:54.095 -> I (3271774) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:38:40.518 -> I (3318174) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:38:40.518 -> I (3318184) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:38:42.909 -> [0;32mI (3320584) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:38:48.693 -> I (3326354) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:38:48.693 -> I (3326354) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:38:54.928 -> I (3332584) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:38:54.928 -> I (3332594) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:39:09.158 -> I (3346834) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:39:09.158 -> I (3346834) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:39:09.893 -> I (3347564) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:39:09.893 -> I (3347564) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:39:13.924 -> I (3351584) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:39:13.924 -> I (3351594) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:39:28.692 -> I (3366364) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:39:28.692 -> I (3366364) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:39:33.024 -> I (3370694) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:39:33.024 -> I (3370694) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:39:33.790 -> I (3371474) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:39:33.790 -> I (3371474) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:39:34.822 -> I (3372504) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:39:34.822 -> I (3372504) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:39:37.314 -> I (3374994) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:39:37.314 -> I (3374994) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:39:43.391 -> I (3381064) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:39:43.391 -> I (3381064) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:39:47.424 -> I (3385084) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:39:47.424 -> I (3385084) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:40:15.938 -> I (3413604) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:40:15.938 -> I (3413604) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:40:19.956 -> I (3417634) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:40:19.956 -> I (3417634) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:45:16.501 -> I (3714174) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:45:16.501 -> I (3714174) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:45:20.820 -> I (3718494) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:20, winSize:64
+23:45:21.850 -> W (3719534) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:45:21.850 -> I (3719534) wifi:<ba-del>idx:2, tid:0
+23:45:23.112 -> I (3720794) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:45:23.112 -> I (3720794) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:45:23.810 -> I (3721474) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:45:23.810 -> I (3721474) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:45:27.474 -> I (3725134) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:45:27.474 -> I (3725134) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:45:51.141 -> I (3748804) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:45:51.141 -> I (3748804) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:46:02.110 -> I (3759754) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:46:02.110 -> I (3759754) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:46:02.498 -> I (3760174) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:46:02.498 -> I (3760184) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:46:02.731 -> [0;32mI (3760394) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:46:04.859 -> [0;32mI (3762524) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:46:05.291 -> I (3762974) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:21, winSize:64
+23:46:23.185 -> W (3780874) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:46:23.185 -> I (3780874) wifi:<ba-del>idx:2, tid:0
+23:46:31.289 -> I (3788944) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:146, winSize:64
+23:47:27.920 -> W (3845604) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:47:27.920 -> I (3845604) wifi:<ba-del>idx:2, tid:0
+23:47:28.584 -> I (3846234) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:47:28.584 -> I (3846234) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:47:29.314 -> I (3846974) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:47:29.314 -> I (3846974) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:47:32.234 -> I (3849894) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:47:32.234 -> I (3849894) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:47:33.560 -> [0;32mI (3851244) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:47:40.534 -> I (3858204) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:12, winSize:64
+23:47:43.188 -> W (3860864) wifi:[ADDBA]rx delba, code:37, delete tid:0
+23:47:43.188 -> I (3860864) wifi:<ba-del>idx:2, tid:0
+e
+4
+23:47:49.559 -> I (3867224) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:48:05.604 -> I (3883264) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:48:05.604 -> I (3883264) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:48:06.637 -> I (3884294) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:48:06.637 -> I (3884294) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:48:07.938 -> [0;32mI (3885594) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+23:48:11.372 -> I (3889034) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+23:48:11.372 -> I (3889044) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:49:36.532 -> I (3974194) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:49:36.532 -> I (3974194) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:49:40.557 -> I (3978224) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:49:40.557 -> I (3978224) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:50:27.531 -> I (4025204) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:50:27.531 -> I (4025204) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:50:31.582 -> I (4029234) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:50:31.582 -> I (4029234) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:50:34.704 -> I (4032374) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:50:34.704 -> I (4032374) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:50:38.725 -> I (4036394) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:50:38.725 -> I (4036394) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:51:06.223 -> I (4063894) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+23:51:06.223 -> I (4063894) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+23:51:10.273 -> I (4067934) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+23:51:10.273 -> I (4067934) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+00:14:45.524 -> I (5483164) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+00:14:45.524 -> I (5483164) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+00:14:47.947 -> [0;32mI (5485604) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+00:14:49.707 -> I (5487354) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:13, winSize:64
+00:14:49.707 -> W (5487354) wifi:[ADDBA]rx delba, code:37, delete tid:0
+00:14:49.707 -> I (5487364) wifi:<ba-del>idx:2, tid:0
+00:14:49.707 -> W (5487364) wifi:[ADDBA]rx delba, code:37, delete tid:0
+00:14:54.058 -> I (5491704) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+00:14:54.058 -> I (5491704) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:29:00.533 -> I (9938144) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:29:00.533 -> I (9938144) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+01:29:00.836 -> [0;32mI (9938464) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+01:29:01.825 -> I (9939454) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:13, winSize:64
+01:31:04.341 -> W (10061964) wifi:[ADDBA]rx delba, code:37, delete tid:0
+01:31:04.341 -> I (10061964) wifi:<ba-del>idx:2, tid:0
+01:31:09.221 -> I (10066834) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 658531, bss:0x3ffe18e4
+01:31:09.221 -> I (10066834) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:15.225 -> I (10072844) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:15.225 -> I (10072844) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+01:31:16.300 -> I (10073914) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:16.300 -> I (10073914) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+01:31:19.737 -> I (10077334) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:19.737 -> I (10077334) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+01:31:23.734 -> I (10081354) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 34212962, bss:0x3ffe18e4
+01:31:23.734 -> I (10081354) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:25.975 -> I (10083584) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:25.975 -> I (10083594) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+01:31:28.838 -> I (10086434) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 33688674, bss:0x3ffe18e4
+01:31:28.838 -> I (10086434) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:38.836 -> I (10096444) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:38.836 -> I (10096444) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+01:31:42.871 -> I (10100474) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 34212962, bss:0x3ffe18e4
+01:31:42.871 -> I (10100474) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:51.268 -> I (10108884) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:31:51.268 -> I (10108884) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+01:31:53.703 -> [0;32mI (10111324) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+01:31:55.735 -> [0;32mI (10113354) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.3[0m
+01:31:55.977 -> I (10113574) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:15, winSize:64
+01:31:59.141 -> W (10116754) wifi:[ADDBA]rx delba, code:37, delete tid:0
+01:31:59.141 -> I (10116754) wifi:<ba-del>idx:2, tid:0
+01:32:03.080 -> I (10120674) wifi:<ba-add>idx:2 (ifx:1, b0:dc:ef:81:28:06), tid:0, ssn:84, winSize:64
+01:33:38.396 -> I (10216004) wifi:max connection, deauth!
+01:33:38.931 -> I (10216534) wifi:max connection, deauth!
+01:33:39.468 -> I (10217084) wifi:max connection, deauth!
+01:33:40.002 -> I (10217614) wifi:max connection, deauth!
+01:33:40.569 -> I (10218174) wifi:max connection, deauth!
+01:33:41.102 -> I (10218704) wifi:max connection, deauth!
+01:33:41.637 -> I (10219264) wifi:max connection, deauth!
+01:33:42.169 -> I (10219794) wifi:max connection, deauth!
+01:33:45.494 -> I (10223104) wifi:max connection, deauth!
+01:33:46.029 -> I (10223634) wifi:max connection, deauth!
+01:33:49.757 -> I (10227354) wifi:max connection, deauth!
+01:33:50.288 -> I (10227884) wifi:max connection, deauth!
+01:34:01.824 -> I (10239454) wifi:max connection, deauth!
+01:34:02.357 -> I (10239974) wifi:max connection, deauth!
+01:34:06.051 -> I (10243664) wifi:max connection, deauth!
+01:34:06.584 -> I (10244204) wifi:max connection, deauth!
+01:34:15.957 -> I (10253564) wifi:max connection, deauth!
+01:34:16.557 -> I (10254114) wifi:max connection, deauth!
+01:34:19.419 -> I (10257034) wifi:max connection, deauth!
+01:34:19.985 -> I (10257584) wifi:max connection, deauth!
+01:34:32.803 -> I (10270404) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 134243, bss:0x3ffe18e4
+01:34:32.803 -> I (10270404) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:34:32.803 -> I (10270404) wifi:<ba-del>idx:2, tid:0
+01:35:06.263 -> I (10303884) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:35:06.263 -> I (10303884) wifi:station: b0:dc:ef:81:28:06 join, AID=1, bgn, 20
+01:35:10.294 -> I (10307904) wifi:station: b0:dc:ef:81:28:06 leave, AID = 1, bss_flags is 34212962, bss:0x3ffe18e4
+01:35:10.294 -> I (10307904) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:35:32.606 -> I (10330204) wifi:new:<6,0>, old:<6,0>, ap:<6,0>, sta:<0,0>, prof:3
+01:35:32.606 -> I (10330204) wifi:station: a6:4d:d1:fe:05:5b join, AID=1, bgn, 20
+01:35:33.307 -> [0;32mI (10330904) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.4[0m
+01:35:34.401 -> [0;32mI (10332004) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.4[0m
+01:35:34.570 -> I (10332184) wifi:<ba-add>idx:2 (ifx:1, a6:4d:d1:fe:05:5b), tid:0, ssn:16, winSize:64
+01:35:42.309 -> I (10339914) wifi:max connection, deauth!
+01:35:42.309 -> I (10339914) wifi:max connection, deauth!
+01:35:42.309 -> I (10339914) wifi:max connection, deauth!
+01:35:42.309 -> I (10339924) wifi:max connection, deauth!
+01:35:42.309 -> I (10339924) wifi:max connection, deauth!
+01:35:42.309 -> I (10339924) wifi:max connection, deauth!
+01:35:42.309 -> I (10339924) wifi:max connection, deauth!
+01:35:42.342 -> I (10339944) wifi:max connection, deauth!
+01:35:42.342 -> I (10339954) wifi:max connection, deauth!
+01:35:42.342 -> I (10339964) wifi:max connection, deauth!
+01:35:42.376 -> I (10339974) wifi:max connection, deauth!
+01:35:42.376 -> I (10339974) wifi:max connection, deauth!
+01:35:42.376 -> I (10339994) wifi:max connection, deauth!
+01:35:42.409 -> I (10339994) wifi:max connection, deauth!
+01:35:42.409 -> I (10340004) wifi:max connection, deauth!
+01:35:42.409 -> I (10340004) wifi:max connection, deauth!
+01:35:42.409 -> I (10340014) wifi:max connection, deauth!
+01:35:42.409 -> I (10340014) wifi:max connection, deauth!
+01:35:42.442 -> I (10340044) wifi:max connection, deauth!
+01:35:42.442 -> I (10340044) wifi:max connection, deauth!
+01:35:42.442 -> I (10340054) wifi:max connection, deauth!
+01:35:42.442 -> I (10340054) wifi:max connection, deauth!
+01:35:42.442 -> I (10340054) wifi:max connection, deauth!
+01:35:42.442 -> I (10340054) wifi:max connection, deauth!
+01:35:42.442 -> I (10340064) wifi:max connection, deauth!
+01:35:42.442 -> I (10340064) wifi:max connection, deauth!
+01:35:42.475 -> I (10340064) wifi:max connection, deauth!
+01:35:42.475 -> I (10340064) wifi:max connection, deauth!
+01:35:42.475 -> I (10340074) wifi:max connection, deauth!
+01:35:42.475 -> I (10340074) wifi:max connection, deauth!
+01:35:42.475 -> I (10340084) wifi:max connection, deauth!
+01:35:42.475 -> I (10340084) wifi:max connection, deauth!
+01:35:42.475 -> I (10340084) wifi:max connection, deauth!
+01:35:42.475 -> I (10340094) wifi:max connection, deauth!
+01:35:42.475 -> I (10340104) wifi:max connection, deauth!
+01:35:42.508 -> I (10340104) wifi:max connection, deauth!
+01:35:42.508 -> I (10340104) wifi:max connection, deauth!
+01:35:42.508 -> I (10340114) wifi:max connection, deauth!
+01:35:42.508 -> I (10340114) wifi:max connection, deauth!
+01:35:51.287 -> I (10348884) wifi:<ba-add>idx:3 (ifx:1, a6:4d:d1:fe:05:5b), tid:3, ssn:16, winSize:64
+01:35:56.512 -> I (10354134) wifi:max connection, deauth!
+01:35:56.512 -> I (10354134) wifi:max connection, deauth!
+01:35:56.512 -> I (10354134) wifi:max connection, deauth!
+01:35:56.545 -> I (10354134) wifi:max connection, deauth!
+01:35:56.545 -> I (10354134) wifi:max connection, deauth!
+01:35:56.545 -> I (10354144) wifi:max connection, deauth!
+01:35:56.545 -> I (10354144) wifi:max connection, deauth!
+01:35:56.545 -> I (10354154) wifi:max connection, deauth!
+01:35:56.545 -> I (10354154) wifi:max connection, deauth!
+01:35:56.545 -> I (10354154) wifi:max connection, deauth!
+01:35:56.545 -> I (10354164) wifi:max connection, deauth!
+01:35:56.545 -> I (10354164) wifi:max connection, deauth!
+01:35:56.595 -> I (10354164) wifi:max connection, deauth!
+01:35:56.595 -> I (10354174) wifi:max connection, deauth!
+01:35:56.595 -> I (10354174) wifi:max connection, deauth!
+01:35:56.595 -> I (10354184) wifi:max connection, deauth!
+01:35:56.595 -> I (10354184) wifi:max connection, deauth!
+01:35:56.662 -> I (10354284) wifi:max connection, deauth!
+01:35:56.662 -> I (10354284) wifi:max connection, deauth!
+01:35:56.697 -> I (10354294) wifi:max connection, deauth!
+01:35:56.697 -> I (10354294) wifi:max connection, deauth!
+01:35:56.697 -> I (10354304) wifi:max connection, deauth!
+01:35:56.697 -> I (10354314) wifi:max connection, deauth!
+01:35:56.697 -> I (10354314) wifi:max connection, deauth!
+01:35:56.697 -> I (10354314) wifi:max connection, deauth!
+01:35:56.697 -> I (10354324) wifi:max connection, deauth!
+01:35:56.697 -> I (10354324) wifi:max connection, deauth!01:36:40.341 -> I (10397934) wifi:max connection, deauth!
+01:36:40.341 -> I (10397934) wifi:max connection, deauth!
+01:36:40.341 -> I (10397934) wifi:max connection, deauth!
+01:36:40.341 -> I (10397934) wifi:max connection, deauth!
+01:36:40.341 -> I (10397944) wifi:max connection, deauth!
+01:36:40.341 -> I (10397944) wifi:max connection, deauth!
+01:36:40.341 -> I (10397944) wifi:max connection, deauth!
+01:36:40.341 -> I (10397954) wifi:max connection, deauth!
+01:36:40.341 -> I (10397954) wifi:max connection, deauth!
+01:36:40.363 -> I (10397954) wifi:max connection, deauth!
+01:36:40.363 -> I (10397964) wifi:max connection, deauth!
+01:36:40.363 -> I (10397964) wifi:max connection, deauth!
+01:36:40.363 -> I (10397974) wifi:max connection, deauth!
+01:36:40.363 -> I (10397974) wifi:max connection, deauth!
+01:36:40.363 -> I (10397974) wifi:max connection, deauth!
+01:36:40.397 -> I (10397984) wifi:max connection, deauth!
+01:36:40.397 -> I (10397984) wifi:max connection, deauth!
+01:36:40.397 -> I (10397984) wifi:max connection, deauth!
+01:36:40.397 -> I (10397994) wifi:max connection, deauth!
+01:36:40.397 -> I (10397994) wifi:max connection, deauth!
+01:36:40.397 -> I (10398004) wifi:max connection, deauth!
+01:36:40.397 -> I (10398004) wifi:max connection, deauth!
+01:36:40.397 -> W (10398004) wifi:m f deauth reason:5
+01:36:40.397 -> 
+01:36:40.397 -> I (10398014) wifi:max connection, deauth!
+01:36:40.436 -> W (10398014) wifi:m f deauth reason:5
+01:36:40.436 -> 
+01:36:40.436 -> I (10398014) wifi:max connection, deauth!
+01:36:40.436 -> W (10398024) wifi:m f deauth reason:5
+01:36:40.436 -> 
+01:36:40.436 -> I (10398024) wifi:max connection, deauth!
+01:36:40.436 -> W (10398024) wifi:m f deauth reason:5
+01:36:40.436 -> 
+01:36:40.436 -> I (10398034) wifi:max connection, deauth!
+01:36:40.436 -> W (10398034) wifi:m f deauth reason:5
+01:36:40.436 -> 
+01:36:40.436 -> I (10398044) wifi:max connection, deauth!
+01:36:40.436 -> W (10398044) wifi:m f deauth reason:5
+01:36:40.436 -> 
+01:36:40.436 -> I (10398044) wifi:max connection, deauth!
+01:36:40.477 -> W (10398054) wifi:m f deauth reason:5
+01:36:40.477 -> 
+01:36:40.477 -> I (10398054) wifi:max connection, deauth!
+01:36:40.477 -> W (10398054) wifi:m f deauth reason:5
+01:36:40.477 -> 
+01:36:40.477 -> I (10398064) wifi:max connection, deauth!
+01:36:40.477 -> W (10398064) wifi:m f deauth reason:5
+01:36:40.477 -> 
+01:36:40.477 -> I (10398064) wifi:max connection, deauth!
+01:36:40.477 -> W (10398074) wifi:m f deauth reason:5
+01:36:40.477 -> 
+01:36:40.477 -> I (10398074) wifi:max connection, deauth!
+01:36:40.477 -> W (10398084) wifi:m f deauth reason:5
+01:36:40.477 -> 
+01:36:40.477 -> I (10398084) wifi:max connection, deauth!
+01:36:40.477 -> W (10398084) wifi:m f deauth reason:5
+01:36:40.477 -> 
+01:36:40.477 -> I (10398094) wifi:max connection, deauth!
+01:36:40.508 -> W (10398094) wifi:m f deauth reason:5
+01:36:40.508 -> 
+01:36:40.508 -> I (10398094) wifi:max connection, deauth!
+01:36:40.508 -> W (10398104) wifi:m f deauth reason:5
+01:36:40.508 -> 
+01:36:40.508 -> I (10398104) wifi:max connection, deauth!
+01:36:40.508 -> W (10398104) wifi:m f deauth reason:5
+01:36:40.508 -> 
+01:36:40.508 -> I (10398114) wifi:max connection, deauth!
+01:36:40.508 -> W (10398114) wifi:m f deauth reason:5
+01:36:40.508 -> 
+01:36:40.508 -> I (10398124) wifi:max connection, deauth!
+01:36:40.508 -> W (10398124) wifi:m f deauth reason:5
+01:36:40.539 -> 
+01:36:40.539 -> I (10398124) wifi:max connection, deauth!
+01:36:40.539 -> W (10398134) wifi:m f deauth reason:5
+01:36:40.539 -> 
+01:36:40.539 -> I (10398134) wifi:max connection, deauth!
+01:36:40.539 -> W (10398134) wifi:m f deauth reason:5
+01:36:40.539 -> 
+01:36:40.539 -> I (10398144) wifi:max connection, deauth!
+01:36:40.539 -> W (10398144) wifi:m f deauth reason:5
+

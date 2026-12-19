@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.jinnvall.andrtsp.app-mergeDebugResources-60:/values-v19/values-v19.xml",
+            "map": [
+                {
+                    "source": "/home/jason/.gradle/caches/8.11.1/transforms/191a3be4808f6aaa3f8b98c8ecd10bb6/transformed/leanback-1.2.0-alpha01/res/values-v19/values-v19.xml",
+                    "from": {
+                        "startLines": "2,16",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,917",
+                        "endLines": "15,24",
+                        "endColumns": "12,12",
+                        "endOffsets": "912,1521"
+                    },
+                    "to": {
+                        "startLines": "2,16",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,871",
+                        "endLines": "15,24",
+                        "endColumns": "12,12",
+                        "endOffsets": "866,1475"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SRP dark theme tokens (srp-css-theme-pack -> Android) -->
+    <color name="srp_bg">#FF0F0A18</color>
+    <color name="srp_bg_elev_1">#FF161028</color>
+    <color name="srp_bg_elev_2">#FF21163A</color>
+    <color name="srp_surface">#FF1A1230</color>
+    <color name="srp_surface_2">#FF231743</color>
+    <color name="srp_text">#FFF3F3F7</color>
+    <color name="srp_text_muted">#FFC8C9D4</color>
+    <color name="srp_text_subtle">#FF9698AB</color>
+    <color name="srp_primary">#FF12F012</color>
+    <color name="srp_primary_strong">#FF1FFF5B</color>
+    <color name="srp_primary_soft">#FF7BFF9A</color>
+    <color name="srp_primary_contrast">#FF041105</color>
+    <color name="srp_secondary">#FF7A2FFF</color>
+    <color name="srp_accent">#FF00D1FF</color>
+    <color name="srp_border">#FF3D2D61</color>
+    <color name="srp_border_strong">#FF5A4191</color>
+    <color name="srp_success">#FF23D160</color>
+    <color name="srp_warning">#FFFFB020</color>
+    <color name="srp_danger">#FFFF4D6D</color>
+    <color name="srp_info">#FF3FA8FF</color>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Borderless fullscreen TV theme: no status/nav bars, no title, immersive -->
+    <style name="Theme.Andrtsp.NoActionBar" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/srp_bg</item>
+        <item name="android:colorBackground">@color/srp_bg</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDisablePreview">false</item>
+
+        <item name="srpBg">@color/srp_bg</item>
+        <item name="srpSurface">@color/srp_surface</item>
+        <item name="srpText">@color/srp_text</item>
+        <item name="srpTextMuted">@color/srp_text_muted</item>
+        <item name="srpPrimary">@color/srp_primary</item>
+        <item name="srpSecondary">@color/srp_secondary</item>
+        <item name="srpAccent">@color/srp_accent</item>
+        <item name="srpBorder">@color/srp_border</item>
+        <item name="srpSuccess">@color/srp_success</item>
+        <item name="srpWarning">@color/srp_warning</item>
+        <item name="srpDanger">@color/srp_danger</item>
+        <item name="srpRadiusMd">@dimen/srp_radius_md</item>
+    </style>
+</resources>

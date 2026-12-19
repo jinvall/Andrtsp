@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SRP brand tokens mapped from srp-css-theme-pack for Android theming -->
+    <attr name="srpBg" format="color" />
+    <attr name="srpSurface" format="color" />
+    <attr name="srpText" format="color" />
+    <attr name="srpTextMuted" format="color" />
+    <attr name="srpPrimary" format="color" />
+    <attr name="srpSecondary" format="color" />
+    <attr name="srpAccent" format="color" />
+    <attr name="srpBorder" format="color" />
+    <attr name="srpSuccess" format="color" />
+    <attr name="srpWarning" format="color" />
+    <attr name="srpDanger" format="color" />
+    <attr name="srpRadiusMd" format="dimension" />
+</resources>

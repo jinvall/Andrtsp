@@ -1,0 +1,13 @@
+<resources>
+    <dimen name="srp_radius_sm">8dp</dimen>
+    <dimen name="srp_radius_md">12dp</dimen>
+    <dimen name="srp_radius_lg">16dp</dimen>
+    <dimen name="srp_radius_xl">24dp</dimen>
+    <dimen name="srp_space_1">4dp</dimen>
+    <dimen name="srp_space_2">8dp</dimen>
+    <dimen name="srp_space_3">12dp</dimen>
+    <dimen name="srp_space_4">16dp</dimen>
+    <dimen name="srp_space_5">24dp</dimen>
+    <dimen name="srp_space_6">32dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+</resources>

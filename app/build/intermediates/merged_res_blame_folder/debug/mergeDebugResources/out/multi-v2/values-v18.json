@@ -1,0 +1,38 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.jinnvall.andrtsp.app-mergeDebugResources-60:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "/home/jason/.gradle/caches/8.11.1/transforms/886c85412de2712df15eb37291995ba0/transformed/appcompat-1.6.1/res/values-v18/values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                },
+                {
+                    "source": "/home/jason/.gradle/caches/8.11.1/transforms/191a3be4808f6aaa3f8b98c8ecd10bb6/transformed/leanback-1.2.0-alpha01/res/values-v18/values-v18.xml",
+                    "from": {
+                        "startLines": "2,11",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,664",
+                        "endLines": "10,19",
+                        "endColumns": "12,12",
+                        "endOffsets": "659,1251"
+                    },
+                    "to": {
+                        "startLines": "3,12",
+                        "startColumns": "4,4",
+                        "startOffsets": "104,713",
+                        "endLines": "11,20",
+                        "endColumns": "12,12",
+                        "endOffsets": "708,1300"
+                    }
+                }
+            ]
+        }
+    ]
+}
